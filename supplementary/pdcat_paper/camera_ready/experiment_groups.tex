@@ -1,0 +1,14 @@
+\begin{table}[t]
+\caption{Experimental groups. All use seeds 301--305 and report success, tokens, waiting, execution, and objective; repeated low/high points are separate executions.}
+\label{tab:groups}
+\centering\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{.20\textwidth}>{\raggedright\arraybackslash}p{.30\textwidth}>{\raggedright\arraybackslash}p{.42\textwidth}}
+\hline
+Group & Workload and loads & Arms and purpose \\
+\hline
+Primary comparison & 54 screened/matched tasks; low/high & 13 arms; executed policy trade-offs and routing diagnostics (130 episodes). \\
+Four-rate sweep & Same 54 tasks; low, mid-low, medium, high & Single, Bounded, Always, rule control, merged singleton; load/evidence sensitivity (100 episodes). \\
+Complete prompts & 40 unscreened GSM8K tasks; low/high & Natural-Single vs. forced Natural-Team; actual full-prompt collaboration contrast (20 episodes). \\
+\hline
+\end{tabular}
+\end{table}

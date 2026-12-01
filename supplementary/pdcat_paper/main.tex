@@ -1,0 +1,223 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage[varvw]{newtxmath}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{placeins}
+\usepackage{flafter}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={When Is Collaboration Worth the Cost? An Empirical Study of Collaboration Boundaries in Shared-Capacity LLM Agent Systems}, pdfauthor={Chenhao Wei; Hong Rao}}
+\begin{document}
+\title{When Is Collaboration Worth the Cost?\texorpdfstring{\\}{ }
+An Empirical Study of Collaboration Boundaries in Shared-Capacity LLM Agent Systems}
+\titlerunning{Collaboration in Shared-Capacity LLM Agent Systems}
+\author{Chenhao Wei\orcidID{0009-0003-7806-6894}\thanks{Corresponding author.} \and Hong Rao}
+\authorrunning{C. Wei and H. Rao}
+\institute{China University of Mining and Technology, Sun Yueqi Honors College,\\
+Xuzhou, China\\\email{08230916@cumt.edu.cn}}
+\maketitle
+\begin{abstract}
+LLM services must decide whether assigning more agents to one request justifies occupying capacity needed by concurrent requests. We combine a fixed-view information bound with a shared-pool objective covering failures, waiting, execution, and tokens. The information view distinguishes repeated reasoning from complementary evidence; the capacity model includes delays imposed on other requests. On a 54-task controlled workload, mean policy rankings vary across four arrival rates as a descriptive observation, and separate matched-trace runs favor a merged-evidence singleton. On 40 complete-prompt tasks, a forced planner--reasoner policy lowers mean success from 84.0\% to 59.5\% at low load and from 81.0\% to 60.0\% at high load. Objective increases are 30.9 and 36.7, with paired 95\% intervals [26.1,35.7] and [31.6,41.8], positive in all five seeds per load. Five episodes limit exact-test resolution; realized tier changes preclude isolating communication effects. Learned routers show no observed mean advantage over simple rules. Within the evaluated tasks, model family, and serial protocol, these findings motivate assessing evidence consolidation and shared-capacity costs before expanding teams.
+
+\keywords{LLM agents \and Collaboration allocation \and Shared-resource scheduling \and Evidence partitioning}
+\end{abstract}
+
+\section{Introduction}
+Large language model (LLM) applications employ agents to coordinate reasoning and complete complex tasks. MetaGPT and AutoGen support conversational and role-based collaboration~\cite{hong2024metagpt,wu2024autogen}, while multiagent debate and Mixture-of-Agents improve reasoning and output quality~\cite{du2024debate,wang2025moa}. In a shared agent pool, collaboration also consumes capacity that could serve concurrent requests. Its deployment value depends on whether task-level benefits outweigh execution costs and resource contention.
+
+Multiple generation calls and execution dependencies motivate agent runtimes such as SGLang~\cite{zheng2024sglang}. Sarathi-Serve, Llumnix, and DistServe address throughput, dynamic scheduling, and prefill/decode separation~\cite{agrawal2024sarathi,sun2024llumnix,zhong2024distserve}. These resource effects interact with evidence availability: a teammate may repeat reasoning over shared information or supply evidence absent from another agent's view. Workload affects collaboration cost, while information structure affects its potential benefit.
+
+AgentPrune reduces team communication~\cite{zhang2025agentprune}; voting and self-consistency aggregate reasoning attempts~\cite{li2024moreagents,wang2023selfconsistency}; and test-time scaling varies computation with difficulty~\cite{snell2025compute}. RouteLLM balances quality and cost~\cite{ong2025routellm}, while AFlow searches workflows using execution feedback~\cite{zhang2025aflow}. A shared-capacity service faces a further question: when should it form a team instead of dispatching one agent or increasing sampling? This requires evaluating capability gains, queueing costs, and complementary evidence together, and testing adaptive routing against simple allocation rules.
+
+We connect a fixed-view information bound with an episode-level capability--cost decomposition. The primary two-rate experiment compares singleton, team, and learned allocation; a separate four-rate sweep adds a merged-evidence singleton. Paired-seed intervals quantify execution uncertainty, and fixed-policy reweighting tests objective sensitivity. Teams improve mean success on the screened workload but can worsen deployment cost; its ranking reversal remains statistically unresolved. On 40 unscreened complete prompts, an explicit planner--reasoner policy reduces success and increases cost relative to a singleton. Cross-seed replay diagnoses routing consistency without bounding deployable gains, and self-consistency is compared only in success and tokens. These evaluations distinguish evidence access from allocation costs within the studied setting.
+
+Our contributions are: (1) shared-capacity team allocation beyond per-query model choice; (2) an exact decomposition of success, waiting, execution, and token costs; (3) a fixed-view bound separating computation from complementary evidence; and (4) primary, load-sweep, and complete-prompt evaluations with paired uncertainty and router diagnostics.
+
+\section{Background and Related Work}
+\label{sec:related-work}
+
+Frameworks organize agent roles and conversations~\cite{chen2024agentverse,hong2024metagpt,qian2024chatdev,wu2024autogen}. Other work improves consensus~\cite{chen2024reconcile} or optimizes interactions~\cite{wang2025agentdropout,zhang2025agentprune,zhuge2024gptswarm}. We ask whether reserving teams benefits concurrent requests.
+
+\input{camera_ready/related_work.tex}
+
+Budget scaling and repeated sampling expand reasoning computation~\cite{chang2025hybrid,muennighoff2025s1,wang2023selfconsistency}. Chain of Agents exchanges evidence~\cite{zhang2024chainagents}. Model selection and workflow search address computation choices~\cite{chen2024frugalgpt,ong2025routellm,zhang2025aflow}. Serving systems optimize execution~\cite{duan2024muxserve,lin2024parrot,zheng2024sglang}. Table~\ref{tab:related} compares their assumptions and limitations.
+
+These approaches improve team interactions, per-query choices, or serving execution, but those improvements alone do not establish whether reserving more roles benefits a shared service. Our comparison addresses that allocation question by combining evidence availability with capacity occupied and waiting imposed on concurrent requests.
+
+\section{System Model and Problem Formulation}
+\label{sec:system-model}
+
+\subsection{Pool, Evidence, and Allocation}
+Role-specific instances form a finite pool $\mathcal A$. Task $i$ arrives at $a_i$, is dispatched at $d_i$, and completes at $c_i$. Each coalition contains a reasoner and uses only free instances:
+\begin{equation}
+C_i\in\mathcal C_i(t),\qquad C_i\subseteq\mathcal A_{\mathrm{free}}(t).
+\label{eq:capacity}
+\end{equation}
+The scheduler scans pending tasks in arrival order, skips unavailable choices for the current round, and rechecks later. Reserved instances remain occupied until coalition completion. Roles execute serially with the preceding transcript; times come from actual calls. Rechecking guarantees neither admission nor eventual completion.
+
+Complete prompts supply the original problem to every role; partitioned prompts give planner and reasoner separate portions. The observable partition flag informs allocation, but reference answers and future outcomes are hidden. Single prefers a reasoner; Bounded requests a pair on partitioned tasks below a queue cutoff; Always requests pairs throughout that subset. Complete tasks otherwise use singletons. Preferences need not match realized feasible roles or tiers. Screening for full-prompt success and isolated-view failure constructs a mechanism probe, not representative traffic or information-theoretic impossibility.
+
+\subsection{Information Limit of Repeated Sampling}
+Let $Y$ be a countable answer and $V$ the sampling agent's entire information. Without retrieval or communication, a fixed model and aggregator return $\widehat Y_k=g(V,U)$, where $U\perp Y\mid V$. For every sample budget $k$,
+\begin{equation}
+\Pr(\widehat Y_k=Y)\leq\beta(V):=\mathbb E[\max_y\Pr(Y=y\mid V)].
+\label{eq:information-ceiling}
+\end{equation}
+Conditioning on $V$ makes success a convex combination of answer posteriors, bounded by their maximum. Additional message $M$ yields $\beta(V,M)\geq\beta(V)$ because an optimal rule may ignore it. This does not guarantee actual LLM gains or imply that observed failures establish $\beta(V)<1$.
+
+\subsection{Deployment Objective and Collaboration Boundary}
+Let $y_i\in\{0,1\}$ denote graded success and $T_i$ the total prompt and completion tokens consumed for task $i$. Define waiting time $w_i=d_i-a_i$, execution interval $e_i=c_i-d_i$, and flow time $f_i=w_i+e_i$. All compared episodes contain the same $N$ completed tasks and paired arrival streams. We use
+\begin{equation}
+J_i=60(1-y_i)+f_i+\frac{T_i}{400},\qquad
+\overline{J}_{\pi}=\frac{1}{N}\sum_{i=1}^{N}J_i^{\pi}.
+\label{eq:objective}
+\end{equation}
+Time is in seconds and lower values are preferable. The default preference prices one failure as 60 seconds and 400 tokens as one second; waiting and execution each have unit weight. These are configured reference trade-offs, not empirical monetary valuations or a fitted optimum. Sect.~\ref{sec:weight-sensitivity} rescores alternative weights. For policies $\pi_0$ (Single) and $\pi_1$ (a team rule), let $\delta s=\overline{y}_1-\overline{y}_0$ and $\delta x=\overline{x}_1-\overline{x}_0$ for $x\in\{w,e,T\}$, where bars denote averages over the common task set.
+
+Subtracting episode objectives gives the team cost difference
+\begin{equation}
+\Delta J:=\overline J_{\pi_1}-\overline J_{\pi_0}
+=-60\delta s+\delta w+\delta e+\delta T/400.
+\label{eq:decomposition}
+\end{equation}
+The team improves mean cost exactly when $\Delta J<0$. This identity includes waiting imposed on tasks receiving no team and requires no task independence. It is a whole-policy comparison, not an isolated allocation effect. \emph{Threshold remark.} If the expected team cost difference is continuous and strictly increasing with arrival rate and changes sign, it has one zero by continuity and monotonicity. Our four discrete loads do not establish these assumptions.
+
+\subsection{Routing Headroom and Reproducibility}
+For $\mathcal P=\{\mathrm{Single,Bounded,Always}\}$ and five seeds, leave-one-seed-out selection uses known task identities:
+\begin{equation}
+\widehat\pi_{i,-s}=\arg\min_{\pi\in\mathcal P}\frac1{S-1}\sum_{u\ne s}J_{i,u}^{\pi},\quad
+G_{\mathrm{LOO}}=\frac1{NS}\sum_{i,s}(J_{i,s}^{\pi^*}-J_{i,s}^{\widehat\pi_{i,-s}}).
+\label{eq:loo-gain}
+\end{equation}
+Here $\pi^*$ is the retrospectively best fixed rule. Hindsight instead selects the minimum on the evaluated seed. Both mix outcomes from different policy episodes without reconstructing queues; neither bounds deployable gains or tests unseen-task generalization. Learned policies are separately executed.
+
+\section{Experimental Setup}
+\label{sec:experimental-setup}
+Table~\ref{tab:groups} separates the three experimental groups. Primary and sweep episodes are retained separately. Within the sweep, merged and original-evidence policies ran in separate execution blocks with matched tasks, seeds, and arrivals; their cross-block comparison is descriptive and remains exposed to runtime drift.
+\input{camera_ready/experiment_groups.tex}
+
+\subsection{Platform and Workload}
+Three vLLM endpoints serve Qwen2.5-Instruct-AWQ 14B, 3B, and 1.5B models on an AutoDL cloud GPU reported by the operator as a modified RTX 4080S with 32\,GB VRAM, not the retail specification. Six roles each have two 14B, one 3B, and one 1.5B logical slots. These 24 reservations share three model endpoints, not 24 replicas. Four reasoner slots limit reasoning concurrency, and every coalition slot remains reserved through serial execution. Execution includes endpoint queueing and generation; these components were not separately logged. Historical vLLM version, batching, and memory-allocation flags are unavailable. The reasoner supplies the answer unless a subsequent reviewer explicitly rejects and replaces it.
+
+The GSM8K workload\footnote{\url{https://huggingface.co/datasets/openai/gsm8k}} contains 52 development and 54 evaluation tasks (split seed 8383), each half complete and half partitioned. A deterministic cut uses the sentence boundary nearest the character midpoint, or a word boundary if necessary. Planner receives the prefix with an \texttt{EVIDENCE:} quotation instruction; other roles receive the suffix. Missing views error rather than reveal the full prompt. Screening requires full-prompt success and both isolated-view failures, not relay success; normal tasks are unscanned. Evaluation IDs are excluded from calibration/training. Numeric grading tolerance is $\max(10^{-4},10^{-4}|y_{\mathrm{gold}}|)$.
+
+The separate sweep adds rates 0.5985 and 0.6732 tasks/s and a singleton receiving both evidence portions without assembly/transfer charges. Low/high endpoints are re-executed. The 40-task natural GSM8K batch is filtered only for numeric answers; three IDs overlap development and none evaluation. Earlier rules all used singletons there. The new Natural-Team requires an exact planner--reasoner pair on every complete prompt, waiting if unavailable, while Natural-Single repeats Single's tier preference. Both roles see the full prompt; reasoner also sees planner output. This produces 20 paired episodes and 800 task records. Realized tiers may differ.
+
+Serial policy runs use temperature 0, request seed 20261002, and at most 640 generated tokens per call. Budgets are five calls and 16,000 tokens checked between calls; scheduling ends 900\,s after the last arrival. Polling is 0.05\,s; requests time out at 300\,s with up to two retries. Low/high arrival rates are 0.5237/0.8227 tasks/s; five execution seeds are 301--305.
+
+\subsection{Allocation Policies and Router Training}
+Table~\ref{tab:policies} summarizes the 13 primary arms and the natural contrast. The queue grid $Q\in\{0,6,12,24,\infty\}$ was specified as a heuristic set of operating points; 6 is not a post-hoc optimized threshold. Queue length includes the current task. The implementation reconstructs $q$ from a float32 feature capped at 40, so at exact boundaries rounding can affect inclusion (notably $q=6$); archived code defines the evaluated behavior. Finite thresholds are below the cap. Greedy minimizes calibrated immediate failure/service cost without explicit queue externalities.
+\input{camera_ready/policies.tex}
+
+MLP scores candidates independently; CGAT can encode pairwise competition through shared members, while HGNN preserves full coalition membership. These are representational hypotheses evaluated against the same actions and serial protocol, not assumed improvements. Features encode roles, priors, queue/partition state, and observed agent history. Development exploration produces 832 decisions (seeds 111--118); task-ID hashing assigns 608/224 decisions from 38/14 disjoint tasks to fitting/validation. Training regresses executed-action $J/50$, without counterfactual labels, using Adam (learning rate $0.003$, decay $10^{-4}$, seed 7, clipping 5). MLP/CGAT use width 64 and 300 epochs; HGNN uses width 128 and 1,200 epochs. Graphs have two layers, mean readout, and zero dropout; CGAT has four heads. Validation MSE selects checkpoints; deployment weights remain fixed.
+
+\subsection{Paired Execution and Sampling Baseline}
+Exponential inter-arrival gaps use a development-calibrated high rate and a fixed demand-based low rate. Each seed specifies a common permutation and arrival trace across arms, producing $13\times2\times5=130$ episodes and 7,020 completed task records. Agents and online statistics reset each episode. Arms execute separately in a fixed order; pairing arrivals does not remove runtime drift. Input rates are common, but realized utilization remains policy-dependent.
+
+Self-consistency uses the 14B reasoner with the same task views and empty transcript: five samples at temperature 0.7 and seeds 1000--1004 (270 calls). Voting selects the most frequent nonempty answer, breaking ties by sample order. Tokens sum all calls; unmatched queues/tiers restrict comparison to success and tokens.
+
+\subsection{Metrics and Reporting}
+Success and cost use five paired episodes per condition; queued tasks are not independent replicates. Define $D_s=\overline J_{\pi,s}-\overline J_{\mathrm{Single},s}$, positive for higher cost. We report $\overline D$, descriptive $d_z=\overline D/s_D$, and unadjusted 95\% intervals $\overline D\pm2.776s_D/\sqrt5$, conditional on the fixed tasks and approximately normal episode differences.
+
+Exact two-sided tests enumerate $2^5$ signs under null sign symmetry. Holm families span loads: 24 primary, 12 original-evidence sweep, and two natural contrasts per metric; success is separate. Families were fixed at revision, not preregistered. The five-pair floor $p=0.0625$ precludes rejection at 0.05, not equivalence. Intervals estimate precision; exact tests address rejection. Supplementary CSVs include Benjamini--Hochberg values. Figure~\ref{fig:workload-boundary} uses seed standard errors; Fig.~\ref{fig:cost-benefit}(b) uses paired intervals.
+
+\section{Results and Analysis}
+\label{sec:results}
+
+\subsection{Workload and Task-Structure Boundaries}
+Figure~\ref{fig:workload-boundary}(a) reports high-load means of 43.93, 44.54, and 46.34 for Single, Bounded, and Always, versus 40.54, 38.36, and 38.26 at low load. Paired Always--Single intervals cross zero; the ranking reversal is descriptive. The separate four-rate sweep re-executes low/high endpoints rather than reusing these episodes.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{figures/fig1_workload_boundary.pdf}
+\caption{(a) Executed mean objective. (b) LOO replay gain over Single by evidence condition. Error bars are standard errors of five seed-level means.}
+\label{fig:workload-boundary}
+\end{figure}
+
+LOO gains over Single are 5.27/6.96 on partitioned tasks and $-2.92/-0.48$ on complete prompts at high/low load (Fig.~\ref{fig:workload-boundary}(b)). Separate policy trajectories prevent interpreting these as causal teaming effects.
+
+
+\subsection{Capability Gains versus Deployment Costs}
+A worked high-load example from the same primary episodes illustrates Eq.~\eqref{eq:decomposition}. Single has success 0.400, wait 2.53\,s, execution 4.20\,s, and 475 tokens; Always has 0.574, 11.92\,s, 6.63\,s, and 897 tokens. Using unrounded means, $\Delta J=J_{\mathrm{Always}}-J_{\mathrm{Single}}=-10.44+9.38+2.42+1.06=+2.42$: extra waiting, execution, and tokens exceed the failure reduction. At low load the corresponding balance is $-9.56+3.57+2.63+1.08=-2.28$. The waiting contribution rises by 5.81 points, while the remaining contributions together change by about $-1.12$, producing the 4.70-point shift in mean $\Delta J$. Waiting therefore dominates the accounting change, consistent with contention for four reasoner slots; this decomposition does not isolate a causal mechanism (Fig.~\ref{fig:cost-benefit}).
+
+Bounded uses mean coalition size 1.27/1.45 at high/low load versus Always's 1.50, moderating reservations but not establishing an optimal cutoff.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{figures/fig2_cost_benefit.pdf}
+\caption{Changes relative to Single. (a) Mean success gain. (b) Mean objective difference with approximate paired 95\% intervals across five seeds. Positive objective differences are worse.}
+\label{fig:cost-benefit}
+\end{figure}
+
+\subsection{Evidence Concentration and Load Sensitivity}
+In the separate sweep, merged-evidence success is 0.859, 0.819, 0.778, and 0.785 at low, mid-low, medium, and high rates, versus 0.415, 0.419, 0.430, and 0.396 for Single. Table~\ref{tab:extended-load} reports their objectives. Merged is a descriptive cross-block comparison with matched arrivals and zero assembly charge, outside the original-evidence rule-test family. Among principal rules, Bounded has the lowest mean at low load, Always at mid-low, and Single at medium/high. Control repeats Always's rule independently: its low/mid-low means 38.40/40.18 differ from Always's 40.21/38.47. Such repeat-run variability cautions against overinterpreting close rankings; it is not a universal noise floor.
+
+\input{analysis/extended_load.tex}
+
+\subsection{Explicit Teaming on Complete Prompts}
+Natural-Team executes two calls per task; all 800 records complete without logged errors under matched arrivals. Success falls from 0.840/0.810 to 0.595/0.600 at low/high load (Table~\ref{tab:natural-workload}). Objective differences are 30.91 (95\% interval $[26.08,35.73]$) and 36.69 ($[31.59,41.79]$), positive in 5/5 episodes ($d_z=7.95/8.93$). Exact $p=0.0625$ is the five-pair floor (Holm $p_H=0.125$); no rejection at 0.05 is claimed. Success differences are $-24.5$ percentage points (95\% interval $[-28.5,-20.5]$) and $-21.0$ ($[-25.7,-16.3]$), negative in every seed.
+
+The objective increase decomposes into failure 14.70/12.60, waiting 9.08/17.05, execution 5.24/5.13, and tokens 1.89/1.91 at low/high load. Thus this team policy worsens both capability and deployment cost. It also changes realized tiers: the reasoner's 14B share drops from 51.5\% to 26.5\% at low load and from 31.0\% to 23.0\% at high load. This is a shared-pool policy comparison; it does not isolate transcript effects or establish that collaboration at a fixed tier reduces reasoning quality.
+
+\input{analysis/natural_workload.tex}
+
+\subsection{Sampling Budget and Evidence Availability}
+SC@5 achieves success 0.463 at 2,443 tokens per task. At high load, Bounded achieves 0.496 at 707 tokens and Always 0.574 at 897 tokens; supplemental Fig.~S1 gives all configurations. This mean success--token advantage excludes latency and objective comparisons: SC uses fixed 14B inference without matched queues.
+
+SC voting succeeds on 0/27 partitioned tasks and 25/27 complete tasks (0.926); any-correct-sample selection gives only 1/27 on partitioned tasks. This is consistent with Eq.~\eqref{eq:information-ceiling}, but proves neither a ceiling below one nor general sampling inferiority on unscreened workloads.
+
+
+
+\subsection{Routing Margins and Learned-Policy Outcomes}
+Hindsight selects each task's lowest recorded outcome using the evaluated seed; LOO selects using the other four seeds. Against the retrospectively best principal rule, their gains are 12.51/10.90 and 1.17/0.96 at high/low load (Fig.~\ref{fig:routing-margin}). Hindsight selects favorable execution noise as well as task structure: only 7/54 tasks retain the same best principal rule across all five seeds at either load. LOO reduces this selection optimism but still assumes known identities. Both splice outcomes from distinct queue trajectories; executed routers instead change future queues and feasible actions. Thus neither replay number is a deployable routing bound, and the three-rule catalogue differs from learned candidates.
+
+Table~\ref{tab:exact} includes the two principal teaming rules, all three learned routers, and the natural contrast at both loads; the CSV contains the remaining rule controls and all success contrasts. The executed learned means are 47.19/53.78/52.62 at high load and 43.40/40.10/49.36 at low load for MLP/CGAT/HGNN. None improves the best simple-rule mean. All learned-router contrasts except low-load CGAT have higher cost than Single in 5/5 seeds; Table~\ref{tab:exact} gives their intervals and corrected tests. Greedy's 77.60/62.16 means also illustrate the limits of immediate-cost allocation here.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{figures/fig4_headroom_cdf.pdf}
+\caption{Task--seed replay gains over the best principal rule. LOO selects on other seeds; hindsight selects on the evaluated seed. Neither curve describes a re-executed mixed policy.}
+\label{fig:routing-margin}
+\end{figure}
+
+\input{camera_ready/analysis/exact_statistics.tex}
+
+\subsection{Router Diagnostics}
+Table~\ref{tab:router-diagnostics} reevaluates 224 validation decisions from 14 tasks; agreement measures logged exploration. Panel B's full-feature HGNN and ablations share 600 epochs, seed 7, split, and architecture; panel A's deployed HGNN uses 1,200 epochs. Removing partition or pressure worsens MSE; prior or composition removal slightly improves it. Myopic-cost removal yields regret 5.46 against untouched costs. Graph models test relational hypotheses, but their added complexity has no demonstrated deployment advantage.
+
+Validation permutations flip CGAT/HGNN choices by 30.4/20.1\% for partition and 16.5/28.1\% for pressure. These are single-permutation diagnostics, not causal importance. Five-bin calibration plots and candidate scores accompany the package; MLP/CGAT/HGNN mean prediction biases are +1.06/+2.73/+2.96 objective units. This checkpoint-selection split is not independent calibration. Separate task-grouped rule-routing CV is offline replay over a different catalogue; a load proxy derived from observed Single outcomes is used only for posterior diagnostics. Sparse counterfactual coverage, unstable labels, and policy-induced state shift are plausible, unisolated failure sources. No marginal deployment advantage of learned components is established.
+
+\input{camera_ready/analysis/router_diagnostics.tex}
+
+\subsection{Fixed-Policy Weight Sensitivity}
+\label{sec:weight-sensitivity}
+We rescore frozen outcomes as $J_i(\alpha,\beta,\gamma)=\alpha(1-y_i)+\beta f_i+\gamma T_i$ for $\alpha\in\{30,60,120\}$, $\beta\in\{0.5,1,2\}$, and $\gamma\in\{0,1/400,1/100\}$. Table~\ref{tab:sensitivity} shows how one-weight changes alter the lowest-mean rule. With default delay/token weights, Always and Single break even at failure weights 73.87/45.70 under high/low load. These are sample estimates without uncertainty intervals. Reweighting fixes outcomes and queues; it neither retrains policies nor establishes robustness under new execution conditions.
+
+\input{analysis/weight_sensitivity.tex}
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\paragraph{Practical allocation guidance.}
+Assess evidence consolidation within access and context constraints, including its assembly cost. Evaluate bounded teams against Single under light load; protect scarce reasoner capacity under heavy load. Evidence complementarity alone does not guarantee a team benefit. These are evaluation principles, not production guarantees.
+
+\paragraph{Feasibility and deployment boundaries.}
+All 7,020 primary and 800 natural task records completed without logged execution errors at the tested rates; this is finite-run completion, not starvation freedom. Filtering and polling handle temporary unavailability; primary rules may choose other feasible shapes, while Natural-Team waits for its pair. Deployment needs admission control and budget-aware fallback. Between-call limits and noncancelling scheduling cutoffs require completion accounting (supplemental notes S5). Strict role-view errors prevent evidence leakage and require validated inputs.
+
+\paragraph{Scope and reproducibility.}
+Five seeds, small task sets, one model family, and fixed arm order limit generalization. Three natural tasks overlap development; success-history features require feedback. The source package retains inputs and diagnostics, but historical serving settings are incomplete.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+In the recorded episodes, teams improve screened-task mean success, while separate matched-trace comparisons favor merged evidence. The tested forced pair lowers complete-prompt success and raises cost. These observations concern the evaluated serial policies and tiered pool, not collaboration generally or isolated communication effects.
+
+\begin{credits}
+\subsubsection{\discintname}
+The authors have no competing interests to declare that are relevant to the content of this article.
+\end{credits}
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+\end{document}

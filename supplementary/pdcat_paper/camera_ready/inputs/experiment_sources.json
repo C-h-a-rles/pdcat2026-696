@@ -1,0 +1,66 @@
+[
+  {
+    "group": "primary",
+    "load": "low",
+    "tasks": "primary/low_tasks.json",
+    "cells": "primary/low_cells.json",
+    "baseline": "singleE",
+    "n_tasks": 54
+  },
+  {
+    "group": "primary",
+    "load": "high",
+    "tasks": "primary/high_tasks.json",
+    "cells": "primary/high_cells.json",
+    "baseline": "singleE",
+    "n_tasks": 54
+  },
+  {
+    "group": "sweep",
+    "load": "low",
+    "tasks": "sweep/low_tasks.json",
+    "cells": "sweep/low_cells.json",
+    "baseline": "singleE",
+    "n_tasks": 54
+  },
+  {
+    "group": "sweep",
+    "load": "high",
+    "tasks": "sweep/high_tasks.json",
+    "cells": "sweep/high_cells.json",
+    "baseline": "singleE",
+    "n_tasks": 54
+  },
+  {
+    "group": "sweep",
+    "load": "midlow",
+    "tasks": "sweep/midlow_tasks.json",
+    "cells": "sweep/midlow_cells.json",
+    "baseline": "singleE",
+    "n_tasks": 54
+  },
+  {
+    "group": "sweep",
+    "load": "medium",
+    "tasks": "sweep/medium_tasks.json",
+    "cells": "sweep/medium_cells.json",
+    "baseline": "singleE",
+    "n_tasks": 54
+  },
+  {
+    "group": "natural",
+    "load": "low",
+    "tasks": "natural/low_tasks.json",
+    "cells": "natural/low_cells.json",
+    "baseline": "naturalSingle",
+    "n_tasks": 40
+  },
+  {
+    "group": "natural",
+    "load": "high",
+    "tasks": "natural/high_tasks.json",
+    "cells": "natural/high_cells.json",
+    "baseline": "naturalSingle",
+    "n_tasks": 40
+  }
+]

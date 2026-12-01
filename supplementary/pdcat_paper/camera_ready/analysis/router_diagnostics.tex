@@ -1,0 +1,23 @@
+\begin{table}[t]
+\caption{Validation diagnostics (224 decisions, 14 tasks). MSE uses $J/50$; agreement means logged exploration, not optimal labels. Panels have different training budgets; compare ablations only within B.}
+\label{tab:router-diagnostics}
+\centering\small
+\begin{tabular}{lrrr}
+\hline
+Model / ablation & MSE & Agreement (\%) & Myopic regret \\
+\hline
+\multicolumn{4}{l}{A: Deployed checkpoints (MLP/CGAT 300, HGNN 1,200 epochs)} \\
+Deployed MLP & 0.4511 & 16.1 & 10.44 \\
+Deployed CGAT & 0.3018 & 15.6 & 5.04 \\
+Deployed HGNN & 0.3113 & 20.1 & 5.18 \\
+\hline
+\multicolumn{4}{l}{B: Matched HGNN ablations (600 epochs, seed 7)} \\
+Full-feature baseline & 0.3114 & 20.1 & 5.18 \\
+Without partition flag & 0.4046 & 18.3 & 5.29 \\
+Without pressure & 0.3511 & 17.9 & 3.93 \\
+Without candidate prior & 0.3073 & 19.6 & 5.19 \\
+Without composition & 0.3063 & 17.4 & 4.47 \\
+Without myopic cost & 0.3163 & 18.8 & 5.46 \\
+\hline
+\end{tabular}
+\end{table}

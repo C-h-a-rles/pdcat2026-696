@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the PDCAT 2026 paper below."
+title: "When Is Collaboration Worth the Cost? An Empirical Study of Collaboration Boundaries in Shared-Capacity LLM Agent Systems"
+abstract: "Empirical study of when assigning multiple agents to one request is worth the shared capacity it consumes in an LLM service."
+authors:
+  - family-names: "Wei"
+    given-names: "Chenhao"
+    email: "08230916@cumt.edu.cn"
+    affiliation: "China University of Mining and Technology"
+  - family-names: "Rao"
+    given-names: "Hong"
+    affiliation: "China University of Mining and Technology"
+version: "1.0.0"
+date-released: "2026-12-06"
+conference:
+  name: "International Conference on Parallel and Distributed Computing, Applications and Technologies (PDCAT)"
+  year: 2026
+preferred-citation:
+  type: conference-paper
+  title: "When Is Collaboration Worth the Cost? An Empirical Study of Collaboration Boundaries in Shared-Capacity LLM Agent Systems"
+  authors:
+    - family-names: "Wei"
+      given-names: "Chenhao"
+    - family-names: "Rao"
+      given-names: "Hong"
+  year: 2026
+  conference:
+    name: "International Conference on Parallel and Distributed Computing, Applications and Technologies (PDCAT)"

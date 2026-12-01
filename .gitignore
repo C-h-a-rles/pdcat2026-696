@@ -1,0 +1,19 @@
+# Exclude large binary checkpoints; keep inputs, code and diagnostics.
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Local editor / OS noise
+.vscode/
+.idea/
+*.swp
+~$*
+
+# Local render scratch
+.pdf-*/

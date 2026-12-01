@@ -1,0 +1,19 @@
+\begin{table}[t]
+\caption{Policy preferences over feasible candidates. $p$ denotes partitioned evidence and $q$ the pending queue including the current task. Expert/frugal means preferring the strongest/weakest currently free tier, not a fixed model.}
+\label{tab:policies}
+\centering\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.36\textwidth}>{\raggedright\arraybackslash}p{.29\textwidth}}
+\hline
+Policy & Preferred roles / team condition & Tier / resource behavior \\
+\hline
+Single / frugal & Reasoner alone & Expert / frugal; one slot preferred \\
+Expert cutoff $Q$ & Planner--reasoner if $p=1$ and $q\leq Q$; singleton otherwise & Expert; $Q\in\{0,6,12,24,\infty\}$ \\
+Bounded / Always & Cutoff 6 / $\infty$ above & Same expert preference; Always teams only on partitioned tasks \\
+Frugal cutoff 0 & Team if $p=1,q\leq0$ & Expert at $q\leq0$, otherwise frugal \\
+Rule control & Same as Always & Duplicate observable rule; no future information \\
+Greedy / learned & Rank available coalitions & Immediate cost / learned predicted cost \\
+Natural-Single & Same as Single & Re-executed full-prompt arm \\
+Natural-Team & Exact planner--reasoner pair on every task & Expert; waits for a pair, never falls back to singleton \\
+\hline
+\end{tabular}
+\end{table}

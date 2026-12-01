@@ -1,0 +1,19 @@
+\begin{table}[!htb]
+\caption{Fixed-policy reweighting of recorded outcomes. Each row changes one weight from $(\alpha,\beta,\gamma)=(60,1,1/400)$. Best denotes the lowest mean among eight singleton/threshold arms, excluding Rule control and learned arms; $D$ is Always team minus Single. Rankings are descriptive.}
+\label{tab:sensitivity}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrlr}
+\hline
+Setting & High: best & $D$ & Low: best & $D$ \\
+\hline
+Default & Single & $+2.42$ & Expert cutoff 24 & $-2.28$ \\
+$\alpha=30$ & Single & $+7.64$ & Expert cutoff 0 & $+2.50$ \\
+$\alpha=120$ & Always team & $-8.03$ & Expert cutoff 24 & $-11.83$ \\
+$\beta=0.5$ & Always team & $-3.49$ & Expert cutoff 24 & $-5.38$ \\
+$\beta=2$ & Single & $+14.22$ & Expert cutoff 0 & $+3.92$ \\
+$\gamma=0$ & Single & $+1.36$ & Expert cutoff 24 & $-3.36$ \\
+$\gamma=1/100$ & Single & $+5.58$ & Expert cutoff 0 & $+0.96$ \\
+\hline
+\end{tabular}
+\end{table}

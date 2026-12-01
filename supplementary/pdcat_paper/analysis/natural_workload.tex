@@ -1,0 +1,15 @@
+\begin{table}[!htb]
+\caption{Actual singleton versus serial planner--reasoner pair on 40 complete-prompt GSM8K tasks. Means over five paired seeds; lower $J$ is better.}
+\label{tab:natural-workload}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrr}
+\hline
+Load & Arm & Success & Wait (s) & Flow (s) & Tokens & $J$ \\
+\hline
+Low & Natural-Single & 0.840 & 0.51 & 4.49 & 490 & 15.32 \\
+Low & Natural-Team & 0.595 & 9.59 & 18.81 & 1246 & 46.23 \\
+High & Natural-Single & 0.810 & 2.22 & 6.43 & 489 & 19.05 \\
+High & Natural-Team & 0.600 & 19.27 & 28.60 & 1254 & 55.74 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,7294 @@
+{
+  "rows": [
+    {
+      "task_id": "gsm8k-13",
+      "category": "reasoning",
+      "arrival": 0.22905716103080323,
+      "dispatch": 0.2505967617034912,
+      "completion": 8.683056592941284,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=18 pred=18",
+      "tokens": 714,
+      "n_calls": 1,
+      "exec_wall": 8.399563312530518,
+      "cost": 10.23899943191048,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-309",
+      "category": "reasoning",
+      "arrival": 0.8682721272334945,
+      "dispatch": 0.906348466873169,
+      "completion": 6.325658559799194,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 507,
+      "n_calls": 1,
+      "exec_wall": 5.39964747428894,
+      "cost": 6.7248864325657,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-812",
+      "category": "reasoning",
+      "arrival": 1.5479475581138993,
+      "dispatch": 1.5604829788208008,
+      "completion": 3.618393898010254,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=79 pred=0",
+      "tokens": 509,
+      "n_calls": 1,
+      "exec_wall": 2.0500648021698,
+      "cost": 63.34294633989636,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-484",
+      "category": "reasoning",
+      "arrival": 4.482904695527317,
+      "dispatch": 4.52057957649231,
+      "completion": 5.874643087387085,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 389,
+      "n_calls": 1,
+      "exec_wall": 1.3390693664550781,
+      "cost": 2.364238391859768,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1063",
+      "category": "reasoning",
+      "arrival": 8.646777780432686,
+      "dispatch": 8.683005094528198,
+      "completion": 15.824974536895752,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=320 pred=320",
+      "tokens": 471,
+      "n_calls": 1,
+      "exec_wall": 7.109002590179443,
+      "cost": 8.355696756463066,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-113",
+      "category": "reasoning",
+      "arrival": 10.04775083818291,
+      "dispatch": 10.087984800338745,
+      "completion": 16.680763483047485,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=25 pred=25",
+      "tokens": 371,
+      "n_calls": 1,
+      "exec_wall": 6.546094179153442,
+      "cost": 7.560512644864575,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1167",
+      "category": "reasoning",
+      "arrival": 10.16398880254116,
+      "dispatch": 10.188923120498657,
+      "completion": 11.649534225463867,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=120 pred=120",
+      "tokens": 322,
+      "n_calls": 1,
+      "exec_wall": 1.4372217655181885,
+      "cost": 2.290545422922707,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-351",
+      "category": "reasoning",
+      "arrival": 10.281509012876715,
+      "dispatch": 10.289892196655273,
+      "completion": 12.857565879821777,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 532,
+      "n_calls": 1,
+      "exec_wall": 2.5251824855804443,
+      "cost": 3.906056866945063,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-754",
+      "category": "reasoning",
+      "arrival": 10.343724093962843,
+      "dispatch": 11.649486303329468,
+      "completion": 16.479649782180786,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=89 pred=89",
+      "tokens": 633,
+      "n_calls": 1,
+      "exec_wall": 4.8080549240112305,
+      "cost": 7.718425688217943,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-257",
+      "category": "reasoning",
+      "arrival": 10.838541342087538,
+      "dispatch": 12.857507705688477,
+      "completion": 15.875799894332886,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5600 pred=5600",
+      "tokens": 567,
+      "n_calls": 1,
+      "exec_wall": 2.9682998657226562,
+      "cost": 6.454758552245348,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1072",
+      "category": "reasoning",
+      "arrival": 11.63085564448861,
+      "dispatch": 15.82491660118103,
+      "completion": 26.422734260559082,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=85 pred=85",
+      "tokens": 542,
+      "n_calls": 1,
+      "exec_wall": 10.575285196304321,
+      "cost": 16.14687861607047,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1132",
+      "category": "reasoning",
+      "arrival": 14.243277848793472,
+      "dispatch": 15.875743865966797,
+      "completion": 18.085240840911865,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=45000 pred=22500",
+      "tokens": 483,
+      "n_calls": 1,
+      "exec_wall": 2.2079250812530518,
+      "cost": 65.04946299211839,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-888",
+      "category": "reasoning",
+      "arrival": 15.798244775828165,
+      "dispatch": 16.479593515396118,
+      "completion": 17.883790731430054,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 312,
+      "n_calls": 1,
+      "exec_wall": 1.3940598964691162,
+      "cost": 2.865545955601889,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-547",
+      "category": "reasoning",
+      "arrival": 18.638139033111777,
+      "dispatch": 18.68648386001587,
+      "completion": 28.528812408447266,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=81 pred=120",
+      "tokens": 534,
+      "n_calls": 1,
+      "exec_wall": 9.814143419265747,
+      "cost": 71.22567337533549,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-385",
+      "category": "reasoning",
+      "arrival": 19.562538030107206,
+      "dispatch": 19.589412689208984,
+      "completion": 22.402122497558594,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=16 pred=16",
+      "tokens": 480,
+      "n_calls": 1,
+      "exec_wall": 2.788637399673462,
+      "cost": 4.039584467451388,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-496",
+      "category": "reasoning",
+      "arrival": 19.727465195860347,
+      "dispatch": 19.740435361862183,
+      "completion": 21.999741077423096,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=38 pred=38",
+      "tokens": 468,
+      "n_calls": 1,
+      "exec_wall": 2.2383430004119873,
+      "cost": 3.4422758815627486,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-820",
+      "category": "reasoning",
+      "arrival": 21.194246263255263,
+      "dispatch": 21.99968194961548,
+      "completion": 24.010743856430054,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=720 pred=720",
+      "tokens": 465,
+      "n_calls": 1,
+      "exec_wall": 1.971543312072754,
+      "cost": 3.978997593174791,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-629",
+      "category": "reasoning",
+      "arrival": 21.707127454974657,
+      "dispatch": 22.40207529067993,
+      "completion": 24.865829944610596,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=17500 pred=0",
+      "tokens": 419,
+      "n_calls": 1,
+      "exec_wall": 2.424959659576416,
+      "cost": 64.20620248963594,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-190",
+      "category": "reasoning",
+      "arrival": 22.458742334953342,
+      "dispatch": 24.01068902015686,
+      "completion": 25.418495416641235,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=360 pred=360",
+      "tokens": 369,
+      "n_calls": 1,
+      "exec_wall": 1.395892858505249,
+      "cost": 3.882253081687893,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-110",
+      "category": "reasoning",
+      "arrival": 23.584270325677483,
+      "dispatch": 24.865793466567993,
+      "completion": 26.924500465393066,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=45 pred=45",
+      "tokens": 415,
+      "n_calls": 1,
+      "exec_wall": 2.0332884788513184,
+      "cost": 4.377730139715583,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-363",
+      "category": "reasoning",
+      "arrival": 25.257333002782225,
+      "dispatch": 25.41843843460083,
+      "completion": 28.228037357330322,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=9.86",
+      "tokens": 639,
+      "n_calls": 1,
+      "exec_wall": 2.777988910675049,
+      "cost": 64.5682043545481,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-707",
+      "category": "reasoning",
+      "arrival": 25.536825486577506,
+      "dispatch": 26.42269492149353,
+      "completion": 34.899657249450684,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 8.429712533950806,
+      "cost": 10.677831762873177,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-915",
+      "category": "reasoning",
+      "arrival": 28.62869211074929,
+      "dispatch": 28.62903356552124,
+      "completion": 34.8997118473053,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 441,
+      "n_calls": 1,
+      "exec_wall": 6.224668502807617,
+      "cost": 7.373519736556006,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-722",
+      "category": "reasoning",
+      "arrival": 29.46808202749519,
+      "dispatch": 29.481330156326294,
+      "completion": 31.036619424819946,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 6,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=255 pred=255",
+      "tokens": 439,
+      "n_calls": 1,
+      "exec_wall": 1.5454156398773193,
+      "cost": 2.6660373973247573,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-716",
+      "category": "reasoning",
+      "arrival": 30.686763244879426,
+      "dispatch": 30.735452890396118,
+      "completion": 33.54621767997742,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=770 pred=770",
+      "tokens": 564,
+      "n_calls": 1,
+      "exec_wall": 2.7773072719573975,
+      "cost": 4.269454435097991,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1084",
+      "category": "reasoning",
+      "arrival": 31.156667225420847,
+      "dispatch": 31.186973571777344,
+      "completion": 34.348429441452026,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=20 pred=80",
+      "tokens": 447,
+      "n_calls": 1,
+      "exec_wall": 3.1289992332458496,
+      "cost": 64.30926221603119,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-772",
+      "category": "reasoning",
+      "arrival": 31.185279334609668,
+      "dispatch": 33.546175956726074,
+      "completion": 35.2505841255188,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=50 pred=50",
+      "tokens": 561,
+      "n_calls": 1,
+      "exec_wall": 1.66843581199646,
+      "cost": 5.467804790909131,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-43",
+      "category": "reasoning",
+      "arrival": 38.05188039803183,
+      "dispatch": 38.056641817092896,
+      "completion": 46.881935834884644,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=48 pred=48",
+      "tokens": 589,
+      "n_calls": 1,
+      "exec_wall": 8.811725378036499,
+      "cost": 10.302555436852817,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-923",
+      "category": "reasoning",
+      "arrival": 38.311461447689844,
+      "dispatch": 38.35797166824341,
+      "completion": 44.52600073814392,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=2 pred=2",
+      "tokens": 483,
+      "n_calls": 1,
+      "exec_wall": 6.162889242172241,
+      "cost": 7.422039290454077,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-451",
+      "category": "reasoning",
+      "arrival": 39.25653905502189,
+      "dispatch": 39.260201930999756,
+      "completion": 41.76721000671387,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 6,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=11050 pred=11050",
+      "tokens": 456,
+      "n_calls": 1,
+      "exec_wall": 2.4713308811187744,
+      "cost": 3.650670951691978,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-875",
+      "category": "reasoning",
+      "arrival": 40.134020625889534,
+      "dispatch": 40.162437915802,
+      "completion": 41.81787395477295,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=60 pred=60",
+      "tokens": 408,
+      "n_calls": 1,
+      "exec_wall": 1.6188335418701172,
+      "cost": 2.7038533288834157,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1230",
+      "category": "reasoning",
+      "arrival": 41.32241390075602,
+      "dispatch": 41.76716208457947,
+      "completion": 44.77666640281677,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=440 pred=440",
+      "tokens": 575,
+      "n_calls": 1,
+      "exec_wall": 2.9596986770629883,
+      "cost": 4.891752502060754,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-650",
+      "category": "reasoning",
+      "arrival": 44.07720631674898,
+      "dispatch": 44.12436652183533,
+      "completion": 46.02896785736084,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=142 pred=180",
+      "tokens": 563,
+      "n_calls": 1,
+      "exec_wall": 1.8856539726257324,
+      "cost": 63.35926154061186,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-840",
+      "category": "reasoning",
+      "arrival": 46.277973804299634,
+      "dispatch": 46.279465675354004,
+      "completion": 55.712827920913696,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=16 pred=20",
+      "tokens": 712,
+      "n_calls": 1,
+      "exec_wall": 9.38400650024414,
+      "cost": 71.21485411661406,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1037",
+      "category": "reasoning",
+      "arrival": 46.61762366427634,
+      "dispatch": 46.63079261779785,
+      "completion": 48.48841118812561,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 6,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 402,
+      "n_calls": 1,
+      "exec_wall": 1.8143203258514404,
+      "cost": 2.875787523849273,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1226",
+      "category": "reasoning",
+      "arrival": 46.89947753052509,
+      "dispatch": 46.93204879760742,
+      "completion": 54.558642625808716,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 601,
+      "n_calls": 1,
+      "exec_wall": 7.616058826446533,
+      "cost": 9.161665095283626,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-912",
+      "category": "reasoning",
+      "arrival": 47.272025707011714,
+      "dispatch": 47.28334665298462,
+      "completion": 49.59424090385437,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=7.5",
+      "tokens": 484,
+      "n_calls": 1,
+      "exec_wall": 2.261234998703003,
+      "cost": 63.53221519684266,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-901",
+      "category": "reasoning",
+      "arrival": 47.740762636257585,
+      "dispatch": 48.48836064338684,
+      "completion": 51.09853458404541,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=1 pred=2",
+      "tokens": 453,
+      "n_calls": 1,
+      "exec_wall": 2.5810468196868896,
+      "cost": 64.49027194778782,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1250",
+      "category": "reasoning",
+      "arrival": 48.47269803951586,
+      "dispatch": 49.59418773651123,
+      "completion": 50.99817776679993,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=22 pred=22",
+      "tokens": 378,
+      "n_calls": 1,
+      "exec_wall": 1.3600234985351562,
+      "cost": 3.470479727284065,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1117",
+      "category": "reasoning",
+      "arrival": 54.8038352043982,
+      "dispatch": 54.809426069259644,
+      "completion": 64.68230557441711,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=9 pred=9",
+      "tokens": 508,
+      "n_calls": 1,
+      "exec_wall": 9.849000930786133,
+      "cost": 11.148470370018916,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1152",
+      "category": "reasoning",
+      "arrival": 55.90112417707412,
+      "dispatch": 55.91328048706055,
+      "completion": 66.94921207427979,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=12 pred=12",
+      "tokens": 495,
+      "n_calls": 1,
+      "exec_wall": 10.994554042816162,
+      "cost": 12.28558789720567,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-381",
+      "category": "reasoning",
+      "arrival": 56.04864264464578,
+      "dispatch": 56.06433844566345,
+      "completion": 57.47421741485596,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 6,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=67 pred=67",
+      "tokens": 338,
+      "n_calls": 1,
+      "exec_wall": 1.3903815746307373,
+      "cost": 2.2705747702101755,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-540",
+      "category": "reasoning",
+      "arrival": 56.50369498949647,
+      "dispatch": 56.51650333404541,
+      "completion": 58.833088397979736,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=39 pred=39",
+      "tokens": 515,
+      "n_calls": 1,
+      "exec_wall": 2.311765670776367,
+      "cost": 3.616893408483263,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-865",
+      "category": "reasoning",
+      "arrival": 56.91158526833044,
+      "dispatch": 57.47416281700134,
+      "completion": 60.64801216125488,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 482,
+      "n_calls": 1,
+      "exec_wall": 3.171036720275879,
+      "cost": 4.941426892924442,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-300",
+      "category": "reasoning",
+      "arrival": 57.773185044402084,
+      "dispatch": 58.833033323287964,
+      "completion": 60.49622845649719,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=78 pred=78",
+      "tokens": 420,
+      "n_calls": 1,
+      "exec_wall": 1.6388287544250488,
+      "cost": 3.7730434120951086,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-194",
+      "category": "reasoning",
+      "arrival": 57.968011358701766,
+      "dispatch": 60.49616765975952,
+      "completion": 63.52264952659607,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=10 pred=0",
+      "tokens": 563,
+      "n_calls": 1,
+      "exec_wall": 2.995220184326172,
+      "cost": 66.9621381678943,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-980",
+      "category": "reasoning",
+      "arrival": 58.00238017219456,
+      "dispatch": 60.64796018600464,
+      "completion": 62.513619899749756,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 373,
+      "n_calls": 1,
+      "exec_wall": 1.8352882862091064,
+      "cost": 5.443739727555193,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-676",
+      "category": "reasoning",
+      "arrival": 58.04737056926366,
+      "dispatch": 62.51356506347656,
+      "completion": 65.33830428123474,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 443,
+      "n_calls": 1,
+      "exec_wall": 2.7967286109924316,
+      "cost": 8.398433711971078,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1106",
+      "category": "reasoning",
+      "arrival": 59.46573169464381,
+      "dispatch": 63.52259182929993,
+      "completion": 64.83399486541748,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 368,
+      "n_calls": 1,
+      "exec_wall": 1.2914416790008545,
+      "cost": 6.288263170773673,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1007",
+      "category": "reasoning",
+      "arrival": 60.20266534524615,
+      "dispatch": 64.68224787712097,
+      "completion": 70.86032700538635,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=34 pred=34",
+      "tokens": 476,
+      "n_calls": 1,
+      "exec_wall": 6.159459114074707,
+      "cost": 11.847661660140199,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1118",
+      "category": "reasoning",
+      "arrival": 61.93213078506914,
+      "dispatch": 64.83393144607544,
+      "completion": 67.70208311080933,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=5 pred=2",
+      "tokens": 575,
+      "n_calls": 1,
+      "exec_wall": 2.820009469985962,
+      "cost": 67.20745232574018,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-870",
+      "category": "reasoning",
+      "arrival": 61.947871513908545,
+      "dispatch": 65.33823442459106,
+      "completion": 67.80281400680542,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=40 pred=40",
+      "tokens": 418,
+      "n_calls": 1,
+      "exec_wall": 2.4581902027130127,
+      "cost": 6.899942492896875,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-751",
+      "category": "reasoning",
+      "arrival": 64.32827168712316,
+      "dispatch": 66.94917488098145,
+      "completion": 72.51459884643555,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=43 pred=43",
+      "tokens": 598,
+      "n_calls": 1,
+      "exec_wall": 5.555241584777832,
+      "cost": 9.681327159312385,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-1315",
+      "category": "reasoning",
+      "arrival": 64.99062702695282,
+      "dispatch": 67.70203828811646,
+      "completion": 69.15692639350891,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=5 pred=60",
+      "tokens": 469,
+      "n_calls": 1,
+      "exec_wall": 1.4155433177947998,
+      "cost": 65.33879936655609,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 301
+    },
+    {
+      "task_id": "gsm8k-547",
+      "category": "reasoning",
+      "arrival": 1.9502415214075806,
+      "dispatch": 1.9549341201782227,
+      "completion": 12.244505405426025,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=81 pred=120",
+      "tokens": 534,
+      "n_calls": 1,
+      "exec_wall": 10.27989649772644,
+      "cost": 71.62926388401844,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-865",
+      "category": "reasoning",
+      "arrival": 2.5211240933058328,
+      "dispatch": 2.558084726333618,
+      "completion": 13.548695087432861,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 540,
+      "n_calls": 1,
+      "exec_wall": 10.9862539768219,
+      "cost": 12.377570994127028,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-194",
+      "category": "reasoning",
+      "arrival": 2.8328620923977885,
+      "dispatch": 2.8611013889312744,
+      "completion": 5.120906829833984,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 421,
+      "n_calls": 1,
+      "exec_wall": 2.24826717376709,
+      "cost": 3.340544737436196,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-923",
+      "category": "reasoning",
+      "arrival": 3.787952359148986,
+      "dispatch": 3.8151462078094482,
+      "completion": 8.682765483856201,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=2 pred=4.5",
+      "tokens": 800,
+      "n_calls": 1,
+      "exec_wall": 4.843615293502808,
+      "cost": 66.89481312470721,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-754",
+      "category": "reasoning",
+      "arrival": 4.842275000521942,
+      "dispatch": 5.120861291885376,
+      "completion": 9.986875057220459,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=89 pred=89",
+      "tokens": 633,
+      "n_calls": 1,
+      "exec_wall": 4.8288819789886475,
+      "cost": 6.727100056698516,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-363",
+      "category": "reasoning",
+      "arrival": 7.252038343353549,
+      "dispatch": 8.682706832885742,
+      "completion": 11.592537879943848,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=9.86",
+      "tokens": 639,
+      "n_calls": 1,
+      "exec_wall": 2.9081780910491943,
+      "cost": 65.9379995365903,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1152",
+      "category": "reasoning",
+      "arrival": 10.921907629923547,
+      "dispatch": 10.939579248428345,
+      "completion": 14.551725387573242,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=12 pred=12",
+      "tokens": 485,
+      "n_calls": 1,
+      "exec_wall": 3.5753204822540283,
+      "cost": 4.842317757649695,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-43",
+      "category": "reasoning",
+      "arrival": 11.4216591983708,
+      "dispatch": 11.592476606369019,
+      "completion": 14.652074575424194,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=48 pred=240",
+      "tokens": 582,
+      "n_calls": 1,
+      "exec_wall": 3.012392520904541,
+      "cost": 64.68541537705339,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-901",
+      "category": "reasoning",
+      "arrival": 13.361494701530823,
+      "dispatch": 13.397665023803711,
+      "completion": 23.740715265274048,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=1 pred=1",
+      "tokens": 596,
+      "n_calls": 1,
+      "exec_wall": 10.31703805923462,
+      "cost": 11.869220563743225,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-707",
+      "category": "reasoning",
+      "arrival": 15.271441499315227,
+      "dispatch": 15.30414342880249,
+      "completion": 25.40352463722229,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 10.0667085647583,
+      "cost": 11.447083137907063,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-716",
+      "category": "reasoning",
+      "arrival": 15.738615981387573,
+      "dispatch": 15.756370544433594,
+      "completion": 18.366326808929443,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=770 pred=770",
+      "tokens": 478,
+      "n_calls": 1,
+      "exec_wall": 2.608675956726074,
+      "cost": 3.8227108275418704,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1250",
+      "category": "reasoning",
+      "arrival": 17.108816632504656,
+      "dispatch": 17.1117205619812,
+      "completion": 18.46732473373413,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=22 pred=22",
+      "tokens": 378,
+      "n_calls": 1,
+      "exec_wall": 1.3243141174316406,
+      "cost": 2.3035081012294754,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-870",
+      "category": "reasoning",
+      "arrival": 18.366864291832705,
+      "dispatch": 18.416584253311157,
+      "completion": 20.172921419143677,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=40 pred=40",
+      "tokens": 418,
+      "n_calls": 1,
+      "exec_wall": 1.737025499343872,
+      "cost": 2.8510571273109715,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1037",
+      "category": "reasoning",
+      "arrival": 19.82238601144147,
+      "dispatch": 19.871442317962646,
+      "completion": 21.52782106399536,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 474,
+      "n_calls": 1,
+      "exec_wall": 1.6274476051330566,
+      "cost": 2.8904350525538915,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-451",
+      "category": "reasoning",
+      "arrival": 20.896352144778323,
+      "dispatch": 20.925007820129395,
+      "completion": 23.791582107543945,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=11050 pred=11050",
+      "tokens": 453,
+      "n_calls": 1,
+      "exec_wall": 2.844184637069702,
+      "cost": 4.027729962765623,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-110",
+      "category": "reasoning",
+      "arrival": 21.290188512462464,
+      "dispatch": 21.527764320373535,
+      "completion": 23.993372678756714,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=45 pred=309",
+      "tokens": 542,
+      "n_calls": 1,
+      "exec_wall": 2.446810007095337,
+      "cost": 64.05818416629425,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1084",
+      "category": "reasoning",
+      "arrival": 21.73214781679202,
+      "dispatch": 23.740631103515625,
+      "completion": 37.29115867614746,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=20 pred=20",
+      "tokens": 531,
+      "n_calls": 1,
+      "exec_wall": 13.51357889175415,
+      "cost": 16.886510859355443,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1226",
+      "category": "reasoning",
+      "arrival": 22.589276447384055,
+      "dispatch": 23.791519165039062,
+      "completion": 27.366557598114014,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 506,
+      "n_calls": 1,
+      "exec_wall": 3.544520139694214,
+      "cost": 6.042281150729959,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1106",
+      "category": "reasoning",
+      "arrival": 23.382106543747394,
+      "dispatch": 23.99331307411194,
+      "completion": 25.302265405654907,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 368,
+      "n_calls": 1,
+      "exec_wall": 1.2769732475280762,
+      "cost": 2.840158861907513,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-540",
+      "category": "reasoning",
+      "arrival": 23.93338776775198,
+      "dispatch": 25.302205562591553,
+      "completion": 27.517975091934204,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=39 pred=39",
+      "tokens": 505,
+      "n_calls": 1,
+      "exec_wall": 2.1984598636627197,
+      "cost": 4.847087324182223,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-888",
+      "category": "reasoning",
+      "arrival": 24.290792842563317,
+      "dispatch": 25.40346884727478,
+      "completion": 31.347030878067017,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 350,
+      "n_calls": 1,
+      "exec_wall": 5.94236421585083,
+      "cost": 7.9312380355037,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-875",
+      "category": "reasoning",
+      "arrival": 24.920308966563347,
+      "dispatch": 27.366520881652832,
+      "completion": 29.683313846588135,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=60 pred=60",
+      "tokens": 391,
+      "n_calls": 1,
+      "exec_wall": 2.2927045822143555,
+      "cost": 5.740504880024788,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-812",
+      "category": "reasoning",
+      "arrival": 24.95155525295962,
+      "dispatch": 27.51792597770691,
+      "completion": 31.95227289199829,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=79 pred=79",
+      "tokens": 789,
+      "n_calls": 1,
+      "exec_wall": 4.409514904022217,
+      "cost": 8.973217639038673,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1118",
+      "category": "reasoning",
+      "arrival": 25.332332095947283,
+      "dispatch": 29.68325901031494,
+      "completion": 34.421486616134644,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 595,
+      "n_calls": 1,
+      "exec_wall": 4.690423250198364,
+      "cost": 10.576654520187361,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1230",
+      "category": "reasoning",
+      "arrival": 26.28236880831535,
+      "dispatch": 31.346977472305298,
+      "completion": 43.561808347702026,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=440 pred=440",
+      "tokens": 651,
+      "n_calls": 1,
+      "exec_wall": 12.168926000595093,
+      "cost": 18.906939539386677,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1007",
+      "category": "reasoning",
+      "arrival": 26.983889185941948,
+      "dispatch": 31.952218055725098,
+      "completion": 34.42154884338379,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=34 pred=34",
+      "tokens": 509,
+      "n_calls": 1,
+      "exec_wall": 2.4563992023468018,
+      "cost": 8.710159657441842,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-496",
+      "category": "reasoning",
+      "arrival": 27.05719715166973,
+      "dispatch": 34.421430349349976,
+      "completion": 37.240365743637085,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=38 pred=38",
+      "tokens": 421,
+      "n_calls": 1,
+      "exec_wall": 2.815542459487915,
+      "cost": 11.235668591967356,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1117",
+      "category": "reasoning",
+      "arrival": 29.381544450263974,
+      "dispatch": 34.421430349349976,
+      "completion": 36.6864812374115,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=9 pred=9",
+      "tokens": 465,
+      "n_calls": 1,
+      "exec_wall": 2.2524285316467285,
+      "cost": 8.467436787147525,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-13",
+      "category": "reasoning",
+      "arrival": 31.36779252361528,
+      "dispatch": 36.686431646347046,
+      "completion": 39.648629903793335,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=18 pred=20",
+      "tokens": 565,
+      "n_calls": 1,
+      "exec_wall": 2.914752721786499,
+      "cost": 69.69333738017805,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-309",
+      "category": "reasoning",
+      "arrival": 32.696475902298815,
+      "dispatch": 37.24030566215515,
+      "completion": 40.05106520652771,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 447,
+      "n_calls": 1,
+      "exec_wall": 2.798839807510376,
+      "cost": 8.472089304228895,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-912",
+      "category": "reasoning",
+      "arrival": 35.239196444788234,
+      "dispatch": 37.291104555130005,
+      "completion": 42.75953674316406,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=6 pred=6",
+      "tokens": 407,
+      "n_calls": 1,
+      "exec_wall": 5.448678255081177,
+      "cost": 8.537840298375828,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1167",
+      "category": "reasoning",
+      "arrival": 39.546015275264075,
+      "dispatch": 39.648579359054565,
+      "completion": 41.25515079498291,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=120 pred=120",
+      "tokens": 394,
+      "n_calls": 1,
+      "exec_wall": 1.6022288799285889,
+      "cost": 2.694135519718835,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-484",
+      "category": "reasoning",
+      "arrival": 39.77055060487476,
+      "dispatch": 40.05100059509277,
+      "completion": 41.80682015419006,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 389,
+      "n_calls": 1,
+      "exec_wall": 1.7190525531768799,
+      "cost": 3.008769549315307,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-629",
+      "category": "reasoning",
+      "arrival": 43.99397582290469,
+      "dispatch": 44.01294279098511,
+      "completion": 48.376137495040894,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=17500 pred=17500",
+      "tokens": 559,
+      "n_calls": 1,
+      "exec_wall": 4.320586919784546,
+      "cost": 5.779661672136206,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-840",
+      "category": "reasoning",
+      "arrival": 49.39856395567276,
+      "dispatch": 49.42880940437317,
+      "completion": 56.95263075828552,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 8,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=16 pred=20",
+      "tokens": 712,
+      "n_calls": 1,
+      "exec_wall": 7.517690658569336,
+      "cost": 69.33406680261277,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-381",
+      "category": "reasoning",
+      "arrival": 49.42288394224881,
+      "dispatch": 49.42880940437317,
+      "completion": 55.047322034835815,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=67 pred=67",
+      "tokens": 552,
+      "n_calls": 1,
+      "exec_wall": 5.601705074310303,
+      "cost": 7.004438092587006,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1315",
+      "category": "reasoning",
+      "arrival": 50.31142778627123,
+      "dispatch": 50.33263182640076,
+      "completion": 52.33952784538269,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 450,
+      "n_calls": 1,
+      "exec_wall": 1.976269245147705,
+      "cost": 3.153100059111459,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-385",
+      "category": "reasoning",
+      "arrival": 57.81666134370846,
+      "dispatch": 57.85518217086792,
+      "completion": 66.39969182014465,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=16 pred=16",
+      "tokens": 523,
+      "n_calls": 1,
+      "exec_wall": 8.52148175239563,
+      "cost": 9.890530476436194,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1063",
+      "category": "reasoning",
+      "arrival": 57.9031169547256,
+      "dispatch": 57.90601921081543,
+      "completion": 66.2483549118042,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=320 pred=320",
+      "tokens": 471,
+      "n_calls": 1,
+      "exec_wall": 8.332597494125366,
+      "cost": 9.522737957078602,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-820",
+      "category": "reasoning",
+      "arrival": 58.48438694316039,
+      "dispatch": 58.50835657119751,
+      "completion": 60.67471933364868,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=720 pred=720",
+      "tokens": 402,
+      "n_calls": 1,
+      "exec_wall": 2.131575107574463,
+      "cost": 3.1953323904882938,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-722",
+      "category": "reasoning",
+      "arrival": 58.66036980902263,
+      "dispatch": 58.709726333618164,
+      "completion": 60.976181507110596,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=255 pred=405",
+      "tokens": 532,
+      "n_calls": 1,
+      "exec_wall": 2.2380576133728027,
+      "cost": 63.64581169808796,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-751",
+      "category": "reasoning",
+      "arrival": 59.613186920825754,
+      "dispatch": 60.6746609210968,
+      "completion": 63.0361385345459,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=43 pred=43",
+      "tokens": 475,
+      "n_calls": 1,
+      "exec_wall": 2.356426239013672,
+      "cost": 4.610451613720144,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-190",
+      "category": "reasoning",
+      "arrival": 61.35474185657363,
+      "dispatch": 61.37741255760193,
+      "completion": 62.83490777015686,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=360 pred=360",
+      "tokens": 369,
+      "n_calls": 1,
+      "exec_wall": 1.4119081497192383,
+      "cost": 2.402665913583228,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-257",
+      "category": "reasoning",
+      "arrival": 61.754833406392514,
+      "dispatch": 62.83485531806946,
+      "completion": 65.24464225769043,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5600 pred=5600",
+      "tokens": 567,
+      "n_calls": 1,
+      "exec_wall": 2.40812087059021,
+      "cost": 4.907308851297916,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-772",
+      "category": "reasoning",
+      "arrival": 64.09260342290338,
+      "dispatch": 64.13934588432312,
+      "completion": 67.45493769645691,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=50 pred=50",
+      "tokens": 498,
+      "n_calls": 1,
+      "exec_wall": 3.2974729537963867,
+      "cost": 4.607334273553529,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1072",
+      "category": "reasoning",
+      "arrival": 64.96530023333553,
+      "dispatch": 65.2445855140686,
+      "completion": 67.5056471824646,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=85 pred=85",
+      "tokens": 471,
+      "n_calls": 1,
+      "exec_wall": 2.245546579360962,
+      "cost": 3.7178469491290738,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-915",
+      "category": "reasoning",
+      "arrival": 66.163018353758,
+      "dispatch": 66.24829578399658,
+      "completion": 74.4884421825409,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 441,
+      "n_calls": 1,
+      "exec_wall": 8.212854146957397,
+      "cost": 9.427923828782887,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-676",
+      "category": "reasoning",
+      "arrival": 66.1789779187274,
+      "dispatch": 66.39962935447693,
+      "completion": 75.84210085868835,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 539,
+      "n_calls": 1,
+      "exec_wall": 9.39760446548462,
+      "cost": 11.010622939960957,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-980",
+      "category": "reasoning",
+      "arrival": 66.77181411371828,
+      "dispatch": 67.45487642288208,
+      "completion": 68.81016182899475,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 373,
+      "n_calls": 1,
+      "exec_wall": 1.349674940109253,
+      "cost": 2.9708477152764727,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-650",
+      "category": "reasoning",
+      "arrival": 68.40679512413016,
+      "dispatch": 68.40826344490051,
+      "completion": 70.77042031288147,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=142 pred=180",
+      "tokens": 563,
+      "n_calls": 1,
+      "exec_wall": 2.3606326580047607,
+      "cost": 63.77112518875131,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-351",
+      "category": "reasoning",
+      "arrival": 69.03705188369851,
+      "dispatch": 69.06092858314514,
+      "completion": 72.23012351989746,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=10 pred=100",
+      "tokens": 480,
+      "n_calls": 1,
+      "exec_wall": 3.167473077774048,
+      "cost": 64.39307163619895,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-300",
+      "category": "reasoning",
+      "arrival": 69.43277147083565,
+      "dispatch": 70.77035737037659,
+      "completion": 72.43182826042175,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=78 pred=78",
+      "tokens": 420,
+      "n_calls": 1,
+      "exec_wall": 1.618802785873413,
+      "cost": 4.049056789586106,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-113",
+      "category": "reasoning",
+      "arrival": 70.48311961793549,
+      "dispatch": 72.23006176948547,
+      "completion": 73.98694586753845,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=25 pred=25",
+      "tokens": 337,
+      "n_calls": 1,
+      "exec_wall": 1.7219955921173096,
+      "cost": 4.346326249602966,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-1132",
+      "category": "reasoning",
+      "arrival": 70.90703023552582,
+      "dispatch": 72.43175172805786,
+      "completion": 74.53874802589417,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=45000 pred=22500",
+      "tokens": 483,
+      "n_calls": 1,
+      "exec_wall": 2.061885118484497,
+      "cost": 64.83921779036834,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 302
+    },
+    {
+      "task_id": "gsm8k-113",
+      "category": "reasoning",
+      "arrival": 0.5793762670825808,
+      "dispatch": 0.6015512943267822,
+      "completion": 2.811925172805786,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=25 pred=25",
+      "tokens": 371,
+      "n_calls": 1,
+      "exec_wall": 2.18263840675354,
+      "cost": 3.1600489057232055,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-812",
+      "category": "reasoning",
+      "arrival": 0.9507351945423654,
+      "dispatch": 0.9545328617095947,
+      "completion": 9.389358520507812,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=79 pred=79",
+      "tokens": 710,
+      "n_calls": 1,
+      "exec_wall": 8.415584325790405,
+      "cost": 10.213623325965447,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-547",
+      "category": "reasoning",
+      "arrival": 3.3922160725302364,
+      "dispatch": 3.4136340618133545,
+      "completion": 10.994229078292847,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=81 pred=120",
+      "tokens": 534,
+      "n_calls": 1,
+      "exec_wall": 7.531903266906738,
+      "cost": 68.93701300576261,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-751",
+      "category": "reasoning",
+      "arrival": 4.364631006592636,
+      "dispatch": 4.367193698883057,
+      "completion": 6.123976469039917,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=43 pred=43",
+      "tokens": 475,
+      "n_calls": 1,
+      "exec_wall": 1.7397189140319824,
+      "cost": 2.946845462447281,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-875",
+      "category": "reasoning",
+      "arrival": 6.634830326268132,
+      "dispatch": 6.675709247589111,
+      "completion": 8.887135982513428,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=60 pred=60",
+      "tokens": 391,
+      "n_calls": 1,
+      "exec_wall": 2.177743434906006,
+      "cost": 3.229805656245296,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-385",
+      "category": "reasoning",
+      "arrival": 6.891733655376319,
+      "dispatch": 6.927484512329102,
+      "completion": 9.238853931427002,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=16 pred=16",
+      "tokens": 529,
+      "n_calls": 1,
+      "exec_wall": 2.2761340141296387,
+      "cost": 3.669620276050683,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-915",
+      "category": "reasoning",
+      "arrival": 8.241682115597882,
+      "dispatch": 8.887063980102539,
+      "completion": 10.64320707321167,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 409,
+      "n_calls": 1,
+      "exec_wall": 1.7359957695007324,
+      "cost": 3.4240249576137876,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1118",
+      "category": "reasoning",
+      "arrival": 12.592631061794176,
+      "dispatch": 12.59813141822815,
+      "completion": 18.873586416244507,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 6.2672929763793945,
+      "cost": 7.59595535445033,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-980",
+      "category": "reasoning",
+      "arrival": 13.9609596761001,
+      "dispatch": 14.002882957458496,
+      "completion": 21.282248497009277,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 463,
+      "n_calls": 1,
+      "exec_wall": 7.259356498718262,
+      "cost": 8.478788820909179,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1230",
+      "category": "reasoning",
+      "arrival": 14.598784781735368,
+      "dispatch": 14.605287551879883,
+      "completion": 17.818053007125854,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=440 pred=440",
+      "tokens": 575,
+      "n_calls": 1,
+      "exec_wall": 3.1627118587493896,
+      "cost": 4.656768225390486,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-820",
+      "category": "reasoning",
+      "arrival": 16.46752747643673,
+      "dispatch": 16.511595487594604,
+      "completion": 18.471792936325073,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=720 pred=720",
+      "tokens": 465,
+      "n_calls": 1,
+      "exec_wall": 1.9492177963256836,
+      "cost": 3.1667654598883446,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-451",
+      "category": "reasoning",
+      "arrival": 16.951603854813833,
+      "dispatch": 17.817992210388184,
+      "completion": 20.679856061935425,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=11050 pred=11050",
+      "tokens": 453,
+      "n_calls": 1,
+      "exec_wall": 2.846951961517334,
+      "cost": 4.8607522071215925,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-309",
+      "category": "reasoning",
+      "arrival": 17.93085941809421,
+      "dispatch": 18.471741676330566,
+      "completion": 21.031441926956177,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 2.515864610671997,
+      "cost": 4.415582508861965,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-484",
+      "category": "reasoning",
+      "arrival": 20.034445699448888,
+      "dispatch": 20.077255487442017,
+      "completion": 26.147090911865234,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 524,
+      "n_calls": 1,
+      "exec_wall": 6.059354782104492,
+      "cost": 7.422645212416347,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-754",
+      "category": "reasoning",
+      "arrival": 20.59655896884552,
+      "dispatch": 20.67979383468628,
+      "completion": 24.040210008621216,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=89 pred=89",
+      "tokens": 633,
+      "n_calls": 1,
+      "exec_wall": 3.3413376808166504,
+      "cost": 5.026151039775694,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-923",
+      "category": "reasoning",
+      "arrival": 25.106208087030637,
+      "dispatch": 25.143500804901123,
+      "completion": 28.253901958465576,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=2 pred=2",
+      "tokens": 483,
+      "n_calls": 1,
+      "exec_wall": 3.070620059967041,
+      "cost": 4.355193871434938,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-888",
+      "category": "reasoning",
+      "arrival": 27.430784673821968,
+      "dispatch": 27.450961589813232,
+      "completion": 29.357929944992065,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 350,
+      "n_calls": 1,
+      "exec_wall": 1.8873600959777832,
+      "cost": 2.8021452711700974,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1063",
+      "category": "reasoning",
+      "arrival": 28.376925032260445,
+      "dispatch": 28.404332399368286,
+      "completion": 33.87690305709839,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=320 pred=320",
+      "tokens": 471,
+      "n_calls": 1,
+      "exec_wall": 5.4466633796691895,
+      "cost": 6.677478024837944,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1106",
+      "category": "reasoning",
+      "arrival": 30.41639560451817,
+      "dispatch": 30.461230039596558,
+      "completion": 35.93395924568176,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 441,
+      "n_calls": 1,
+      "exec_wall": 5.451518774032593,
+      "cost": 6.620063641163594,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-540",
+      "category": "reasoning",
+      "arrival": 30.671839214646898,
+      "dispatch": 30.71266531944275,
+      "completion": 34.22856378555298,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=39 pred=4.33",
+      "tokens": 508,
+      "n_calls": 1,
+      "exec_wall": 3.49814510345459,
+      "cost": 64.82672457090608,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1250",
+      "category": "reasoning",
+      "arrival": 30.71562552100863,
+      "dispatch": 30.76348352432251,
+      "completion": 32.118282079696655,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=22 pred=22",
+      "tokens": 378,
+      "n_calls": 1,
+      "exec_wall": 1.3463106155395508,
+      "cost": 2.3476565586880263,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-870",
+      "category": "reasoning",
+      "arrival": 32.0347291692223,
+      "dispatch": 32.11823129653931,
+      "completion": 34.379077434539795,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=40 pred=40",
+      "tokens": 499,
+      "n_calls": 1,
+      "exec_wall": 2.246960163116455,
+      "cost": 3.5918482653174926,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1315",
+      "category": "reasoning",
+      "arrival": 32.821186254367426,
+      "dispatch": 33.87684750556946,
+      "completion": 38.645416021347046,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 482,
+      "n_calls": 1,
+      "exec_wall": 4.740407466888428,
+      "cost": 7.02922976697962,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-865",
+      "category": "reasoning",
+      "arrival": 36.13117944267922,
+      "dispatch": 36.134572982788086,
+      "completion": 46.69508147239685,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 540,
+      "n_calls": 1,
+      "exec_wall": 10.559053421020508,
+      "cost": 11.913902029717631,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-363",
+      "category": "reasoning",
+      "arrival": 36.715452358808356,
+      "dispatch": 36.73701047897339,
+      "completion": 40.05302405357361,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 6,
+      "n_candidates": 8,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=5",
+      "tokens": 537,
+      "n_calls": 1,
+      "exec_wall": 3.3089048862457275,
+      "cost": 64.68007169476525,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-43",
+      "category": "reasoning",
+      "arrival": 37.89611895088637,
+      "dispatch": 37.94144248962402,
+      "completion": 41.00952911376953,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=48 pred=240",
+      "tokens": 582,
+      "n_calls": 1,
+      "exec_wall": 3.0264992713928223,
+      "cost": 64.56841016288317,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1037",
+      "category": "reasoning",
+      "arrival": 38.198328744531416,
+      "dispatch": 38.64535355567932,
+      "completion": 49.60483002662659,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 536,
+      "n_calls": 1,
+      "exec_wall": 10.927696704864502,
+      "cost": 12.74650128209517,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-257",
+      "category": "reasoning",
+      "arrival": 39.32161365503855,
+      "dispatch": 40.05296063423157,
+      "completion": 42.72079014778137,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=5600 pred=2400",
+      "tokens": 426,
+      "n_calls": 1,
+      "exec_wall": 2.6231918334960938,
+      "cost": 64.46417649274282,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-772",
+      "category": "reasoning",
+      "arrival": 39.32847183109588,
+      "dispatch": 41.009477853775024,
+      "completion": 43.67773222923279,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=50 pred=50",
+      "tokens": 561,
+      "n_calls": 1,
+      "exec_wall": 2.636591911315918,
+      "cost": 5.751760398136906,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-381",
+      "category": "reasoning",
+      "arrival": 39.60336581073778,
+      "dispatch": 42.720728635787964,
+      "completion": 44.331931829452515,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=67 pred=67",
+      "tokens": 338,
+      "n_calls": 1,
+      "exec_wall": 1.5646789073944092,
+      "cost": 5.573566018714737,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-722",
+      "category": "reasoning",
+      "arrival": 41.44050600124836,
+      "dispatch": 43.67767262458801,
+      "completion": 45.88935947418213,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=255 pred=405",
+      "tokens": 532,
+      "n_calls": 1,
+      "exec_wall": 2.19539737701416,
+      "cost": 65.77885347293376,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-190",
+      "category": "reasoning",
+      "arrival": 42.380059514444966,
+      "dispatch": 44.331871032714844,
+      "completion": 46.543431758880615,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=360 pred=360",
+      "tokens": 368,
+      "n_calls": 1,
+      "exec_wall": 2.1810455322265625,
+      "cost": 5.083372244435649,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-194",
+      "category": "reasoning",
+      "arrival": 45.09560957645452,
+      "dispatch": 45.88930916786194,
+      "completion": 48.350204944610596,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=10 pred=0",
+      "tokens": 500,
+      "n_calls": 1,
+      "exec_wall": 2.4185450077056885,
+      "cost": 64.50459536815607,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-496",
+      "category": "reasoning",
+      "arrival": 45.5796366075943,
+      "dispatch": 46.54336881637573,
+      "completion": 49.05247974395752,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=38 pred=38",
+      "tokens": 421,
+      "n_calls": 1,
+      "exec_wall": 2.4694340229034424,
+      "cost": 4.525343136363217,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1072",
+      "category": "reasoning",
+      "arrival": 49.54035813067373,
+      "dispatch": 49.55396389961243,
+      "completion": 56.97881889343262,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=85 pred=85",
+      "tokens": 569,
+      "n_calls": 1,
+      "exec_wall": 7.392089366912842,
+      "cost": 8.860960762758886,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-840",
+      "category": "reasoning",
+      "arrival": 49.787214580459434,
+      "dispatch": 49.805371046066284,
+      "completion": 58.835208892822266,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=16 pred=20",
+      "tokens": 712,
+      "n_calls": 1,
+      "exec_wall": 9.022900104522705,
+      "cost": 70.82799431236283,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-13",
+      "category": "reasoning",
+      "arrival": 52.24028884711074,
+      "dispatch": 52.26330018043518,
+      "completion": 56.37704372406006,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 6,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=18 pred=18",
+      "tokens": 588,
+      "n_calls": 1,
+      "exec_wall": 4.1006598472595215,
+      "cost": 5.606754876949318,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1152",
+      "category": "reasoning",
+      "arrival": 52.91861686866167,
+      "dispatch": 52.966145753860474,
+      "completion": 55.4743435382843,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=12 pred=12",
+      "tokens": 505,
+      "n_calls": 1,
+      "exec_wall": 2.4734716415405273,
+      "cost": 3.8182266696226295,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-629",
+      "category": "reasoning",
+      "arrival": 56.943392519331645,
+      "dispatch": 56.97875261306763,
+      "completion": 61.342681646347046,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=17500 pred=17500",
+      "tokens": 559,
+      "n_calls": 1,
+      "exec_wall": 4.349194288253784,
+      "cost": 5.7967891270154,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1167",
+      "category": "reasoning",
+      "arrival": 63.11779766639531,
+      "dispatch": 63.14711785316467,
+      "completion": 65.45434999465942,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=120 pred=120",
+      "tokens": 383,
+      "n_calls": 1,
+      "exec_wall": 2.287515163421631,
+      "cost": 3.294052328264112,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1084",
+      "category": "reasoning",
+      "arrival": 66.12803000829453,
+      "dispatch": 66.15619397163391,
+      "completion": 75.41731858253479,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=20 pred=20",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 9.254492044448853,
+      "cost": 10.60428857424026,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-901",
+      "category": "reasoning",
+      "arrival": 66.2542106601592,
+      "dispatch": 66.25715279579163,
+      "completion": 77.0309488773346,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=1 pred=1",
+      "tokens": 596,
+      "n_calls": 1,
+      "exec_wall": 10.72680926322937,
+      "cost": 12.266738217175392,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1117",
+      "category": "reasoning",
+      "arrival": 67.6938146970139,
+      "dispatch": 67.71227264404297,
+      "completion": 69.87013077735901,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 6,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=9 pred=9",
+      "tokens": 403,
+      "n_calls": 1,
+      "exec_wall": 2.109037160873413,
+      "cost": 3.183816080345103,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-707",
+      "category": "reasoning",
+      "arrival": 68.76408939295135,
+      "dispatch": 68.76610970497131,
+      "completion": 71.07879614830017,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 507,
+      "n_calls": 1,
+      "exec_wall": 2.309312582015991,
+      "cost": 3.582206755348823,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-650",
+      "category": "reasoning",
+      "arrival": 70.1031207121043,
+      "dispatch": 70.12085175514221,
+      "completion": 73.39905166625977,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=142 pred=142",
+      "tokens": 517,
+      "n_calls": 1,
+      "exec_wall": 3.2408177852630615,
+      "cost": 4.588430954155466,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-300",
+      "category": "reasoning",
+      "arrival": 70.1974809915394,
+      "dispatch": 71.07874751091003,
+      "completion": 72.74358224868774,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=78 pred=78",
+      "tokens": 420,
+      "n_calls": 1,
+      "exec_wall": 1.6238431930541992,
+      "cost": 3.5961012571483506,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-676",
+      "category": "reasoning",
+      "arrival": 70.28526786501818,
+      "dispatch": 72.74352836608887,
+      "completion": 76.32555294036865,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 641,
+      "n_calls": 1,
+      "exec_wall": 3.5461161136627197,
+      "cost": 7.642785075350468,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1007",
+      "category": "reasoning",
+      "arrival": 70.33827388747216,
+      "dispatch": 73.39898872375488,
+      "completion": 75.77080130577087,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=34 pred=34",
+      "tokens": 401,
+      "n_calls": 1,
+      "exec_wall": 2.3271234035491943,
+      "cost": 6.435027418298718,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-110",
+      "category": "reasoning",
+      "arrival": 70.36818503510456,
+      "dispatch": 75.41725659370422,
+      "completion": 83.05670261383057,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=45 pred=45",
+      "tokens": 519,
+      "n_calls": 1,
+      "exec_wall": 7.6220057010650635,
+      "cost": 13.986017578726006,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-716",
+      "category": "reasoning",
+      "arrival": 70.38474698319618,
+      "dispatch": 75.77074217796326,
+      "completion": 78.99435210227966,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=770 pred=770",
+      "tokens": 478,
+      "n_calls": 1,
+      "exec_wall": 3.203522205352783,
+      "cost": 9.804605119083483,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-912",
+      "category": "reasoning",
+      "arrival": 70.43084115206915,
+      "dispatch": 76.32550263404846,
+      "completion": 78.64181232452393,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=7.5",
+      "tokens": 484,
+      "n_calls": 1,
+      "exec_wall": 2.2848293781280518,
+      "cost": 69.42097117245477,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1226",
+      "category": "reasoning",
+      "arrival": 71.84480357399953,
+      "dispatch": 77.03088903427124,
+      "completion": 84.96205854415894,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 601,
+      "n_calls": 1,
+      "exec_wall": 7.906673908233643,
+      "cost": 14.619754970159407,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-351",
+      "category": "reasoning",
+      "arrival": 72.33421428600433,
+      "dispatch": 78.64175033569336,
+      "completion": 81.15130686759949,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 532,
+      "n_calls": 1,
+      "exec_wall": 2.471334934234619,
+      "cost": 10.147092581595162,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-1132",
+      "category": "reasoning",
+      "arrival": 73.53132445610393,
+      "dispatch": 78.99429845809937,
+      "completion": 81.65279054641724,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=45000 pred=45000",
+      "tokens": 427,
+      "n_calls": 1,
+      "exec_wall": 2.6125471591949463,
+      "cost": 9.188966090313306,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 303
+    },
+    {
+      "task_id": "gsm8k-110",
+      "category": "reasoning",
+      "arrival": 0.6049812052767298,
+      "dispatch": 0.6517994403839111,
+      "completion": 4.112224817276001,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=45 pred=45",
+      "tokens": 519,
+      "n_calls": 1,
+      "exec_wall": 3.4384896755218506,
+      "cost": 4.804743611999271,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-716",
+      "category": "reasoning",
+      "arrival": 5.679452556257811,
+      "dispatch": 5.714894771575928,
+      "completion": 15.930037021636963,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=770 pred=770",
+      "tokens": 520,
+      "n_calls": 1,
+      "exec_wall": 10.177016973495483,
+      "cost": 11.550584465379153,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-772",
+      "category": "reasoning",
+      "arrival": 5.9946342908972285,
+      "dispatch": 6.016107082366943,
+      "completion": 20.47885775566101,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=50 pred=50",
+      "tokens": 618,
+      "n_calls": 1,
+      "exec_wall": 14.436950445175171,
+      "cost": 16.02922346476378,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-309",
+      "category": "reasoning",
+      "arrival": 6.3824010976686685,
+      "dispatch": 6.418382167816162,
+      "completion": 8.979912996292114,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 447,
+      "n_calls": 1,
+      "exec_wall": 2.519535541534424,
+      "cost": 3.7150118986234455,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-980",
+      "category": "reasoning",
+      "arrival": 6.934140999055698,
+      "dispatch": 6.971145868301392,
+      "completion": 8.879161596298218,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 450,
+      "n_calls": 1,
+      "exec_wall": 1.8758838176727295,
+      "cost": 3.07002059724252,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-875",
+      "category": "reasoning",
+      "arrival": 8.37683150333568,
+      "dispatch": 8.879117250442505,
+      "completion": 10.487517833709717,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=60 pred=60",
+      "tokens": 408,
+      "n_calls": 1,
+      "exec_wall": 1.5992836952209473,
+      "cost": 3.130686330374037,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-13",
+      "category": "reasoning",
+      "arrival": 8.946650655570473,
+      "dispatch": 8.979876041412354,
+      "completion": 13.86094617843628,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=18 pred=18",
+      "tokens": 588,
+      "n_calls": 1,
+      "exec_wall": 4.838598012924194,
+      "cost": 6.3842955228658065,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-43",
+      "category": "reasoning",
+      "arrival": 8.982293339236811,
+      "dispatch": 10.487480878829956,
+      "completion": 13.558442115783691,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=48 pred=240",
+      "tokens": 582,
+      "n_calls": 1,
+      "exec_wall": 3.037247657775879,
+      "cost": 66.03114877654689,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-870",
+      "category": "reasoning",
+      "arrival": 9.752930884368888,
+      "dispatch": 13.558405876159668,
+      "completion": 15.878990650177002,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=40 pred=40",
+      "tokens": 499,
+      "n_calls": 1,
+      "exec_wall": 2.282240390777588,
+      "cost": 7.373559765808114,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1072",
+      "category": "reasoning",
+      "arrival": 9.799572921004586,
+      "dispatch": 13.860908031463623,
+      "completion": 17.59841752052307,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=85 pred=85",
+      "tokens": 487,
+      "n_calls": 1,
+      "exec_wall": 3.7230279445648193,
+      "cost": 9.016344599518485,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1226",
+      "category": "reasoning",
+      "arrival": 10.030445705015282,
+      "dispatch": 15.878934621810913,
+      "completion": 20.529978036880493,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=90 pred=150",
+      "tokens": 766,
+      "n_calls": 1,
+      "exec_wall": 4.618792533874512,
+      "cost": 72.41453233186522,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1315",
+      "category": "reasoning",
+      "arrival": 10.03439662353824,
+      "dispatch": 15.929981708526611,
+      "completion": 26.446943283081055,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 479,
+      "n_calls": 1,
+      "exec_wall": 10.496327638626099,
+      "cost": 17.610046659542814,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-754",
+      "category": "reasoning",
+      "arrival": 10.80284654008801,
+      "dispatch": 17.598382472991943,
+      "completion": 22.452621459960938,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=89 pred=89",
+      "tokens": 633,
+      "n_calls": 1,
+      "exec_wall": 4.8232598304748535,
+      "cost": 13.232274919872927,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-351",
+      "category": "reasoning",
+      "arrival": 10.8293143244879,
+      "dispatch": 20.4788019657135,
+      "completion": 30.58513069152832,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 485,
+      "n_calls": 1,
+      "exec_wall": 10.098772764205933,
+      "cost": 20.96831636704042,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1084",
+      "category": "reasoning",
+      "arrival": 13.370781126153641,
+      "dispatch": 20.529921054840088,
+      "completion": 23.464404106140137,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=20 pred=80",
+      "tokens": 544,
+      "n_calls": 1,
+      "exec_wall": 2.8853025436401367,
+      "cost": 71.45362297998649,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-496",
+      "category": "reasoning",
+      "arrival": 14.063222974706592,
+      "dispatch": 22.452561855316162,
+      "completion": 25.233983993530273,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=38 pred=38",
+      "tokens": 421,
+      "n_calls": 1,
+      "exec_wall": 2.761342763900757,
+      "cost": 12.223261018823681,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-888",
+      "category": "reasoning",
+      "arrival": 14.196588544745795,
+      "dispatch": 23.464364528656006,
+      "completion": 24.82942032814026,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 364,
+      "n_calls": 1,
+      "exec_wall": 1.3637826442718506,
+      "cost": 11.542831783394464,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-540",
+      "category": "reasoning",
+      "arrival": 14.282578051773669,
+      "dispatch": 24.829400777816772,
+      "completion": 27.05254316329956,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=39 pred=39",
+      "tokens": 505,
+      "n_calls": 1,
+      "exec_wall": 2.204561948776245,
+      "cost": 14.032465111525891,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1007",
+      "category": "reasoning",
+      "arrival": 15.47826380121473,
+      "dispatch": 25.233927488327026,
+      "completion": 27.557639598846436,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=34 pred=34",
+      "tokens": 401,
+      "n_calls": 1,
+      "exec_wall": 2.2901296615600586,
+      "cost": 13.081875797631705,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1132",
+      "category": "reasoning",
+      "arrival": 15.889829571630104,
+      "dispatch": 26.446905374526978,
+      "completion": 37.79849696159363,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=45000 pred=45000",
+      "tokens": 482,
+      "n_calls": 1,
+      "exec_wall": 11.33920407295227,
+      "cost": 23.113667389963524,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-547",
+      "category": "reasoning",
+      "arrival": 15.901276589976211,
+      "dispatch": 27.052506685256958,
+      "completion": 28.819034814834595,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=81 pred=81",
+      "tokens": 429,
+      "n_calls": 1,
+      "exec_wall": 1.7509229183197021,
+      "cost": 13.990258224858383,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1167",
+      "category": "reasoning",
+      "arrival": 17.146945931890734,
+      "dispatch": 27.557597160339355,
+      "completion": 29.02097749710083,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=120 pred=120",
+      "tokens": 322,
+      "n_calls": 1,
+      "exec_wall": 1.4514498710632324,
+      "cost": 12.679031565210096,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-676",
+      "category": "reasoning",
+      "arrival": 17.595233912489817,
+      "dispatch": 28.818995237350464,
+      "completion": 32.44983220100403,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 641,
+      "n_calls": 1,
+      "exec_wall": 3.5823800563812256,
+      "cost": 16.45709828851421,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-363",
+      "category": "reasoning",
+      "arrival": 18.093362017806157,
+      "dispatch": 29.020944118499756,
+      "completion": 32.90423774719238,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=5",
+      "tokens": 537,
+      "n_calls": 1,
+      "exec_wall": 3.851201295852661,
+      "cost": 76.15337572938623,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-751",
+      "category": "reasoning",
+      "arrival": 21.41652352921898,
+      "dispatch": 30.585075616836548,
+      "completion": 44.16017937660217,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=43 pred=43",
+      "tokens": 598,
+      "n_calls": 1,
+      "exec_wall": 13.567261219024658,
+      "cost": 24.238655847383193,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-901",
+      "category": "reasoning",
+      "arrival": 21.64114736246729,
+      "dispatch": 32.44979500770569,
+      "completion": 36.78878879547119,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=1 pred=1.5",
+      "tokens": 743,
+      "n_calls": 1,
+      "exec_wall": 4.2964887619018555,
+      "cost": 77.0051414330039,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1230",
+      "category": "reasoning",
+      "arrival": 22.371303129624106,
+      "dispatch": 32.904183864593506,
+      "completion": 36.991194009780884,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=440 pred=440",
+      "tokens": 575,
+      "n_calls": 1,
+      "exec_wall": 4.083101987838745,
+      "cost": 16.057390880156778,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-923",
+      "category": "reasoning",
+      "arrival": 24.799574113968713,
+      "dispatch": 36.78872728347778,
+      "completion": 41.63167691230774,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=2 pred=4.5",
+      "tokens": 800,
+      "n_calls": 1,
+      "exec_wall": 4.830071449279785,
+      "cost": 78.83210279833902,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-915",
+      "category": "reasoning",
+      "arrival": 25.45147744602893,
+      "dispatch": 36.9911572933197,
+      "completion": 39.410773515701294,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 409,
+      "n_calls": 1,
+      "exec_wall": 2.418318271636963,
+      "cost": 14.981796069672363,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-865",
+      "category": "reasoning",
+      "arrival": 28.712516521048034,
+      "dispatch": 37.7984414100647,
+      "completion": 50.333080768585205,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 540,
+      "n_calls": 1,
+      "exec_wall": 12.506451606750488,
+      "cost": 22.970564247537173,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-190",
+      "category": "reasoning",
+      "arrival": 29.994925313330288,
+      "dispatch": 39.41073703765869,
+      "completion": 41.631730794906616,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=360 pred=360",
+      "tokens": 368,
+      "n_calls": 1,
+      "exec_wall": 2.1748764514923096,
+      "cost": 12.556805481576328,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1063",
+      "category": "reasoning",
+      "arrival": 32.019466272076805,
+      "dispatch": 41.63161516189575,
+      "completion": 44.160236120224,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=320 pred=320",
+      "tokens": 408,
+      "n_calls": 1,
+      "exec_wall": 2.484633445739746,
+      "cost": 13.160769848147194,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1118",
+      "category": "reasoning",
+      "arrival": 32.343108528292106,
+      "dispatch": 41.63161516189575,
+      "completion": 44.46511507034302,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=5 pred=2",
+      "tokens": 575,
+      "n_calls": 1,
+      "exec_wall": 2.792567729949951,
+      "cost": 73.55950654205091,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-912",
+      "category": "reasoning",
+      "arrival": 32.410485362785046,
+      "dispatch": 44.16013216972351,
+      "completion": 51.902743101119995,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=6 pred=6",
+      "tokens": 407,
+      "n_calls": 1,
+      "exec_wall": 7.720690965652466,
+      "cost": 20.509757738334947,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-385",
+      "category": "reasoning",
+      "arrival": 32.715931155587256,
+      "dispatch": 44.16013216972351,
+      "completion": 46.99510836601257,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=16 pred=16",
+      "tokens": 480,
+      "n_calls": 1,
+      "exec_wall": 2.8277342319488525,
+      "cost": 15.479177210425316,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-650",
+      "category": "reasoning",
+      "arrival": 35.083935253838696,
+      "dispatch": 44.46506094932556,
+      "completion": 46.99516320228577,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=142 pred=180",
+      "tokens": 563,
+      "n_calls": 1,
+      "exec_wall": 2.500793933868408,
+      "cost": 73.31872794844708,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-451",
+      "category": "reasoning",
+      "arrival": 38.96403374880655,
+      "dispatch": 46.99505925178528,
+      "completion": 49.87678003311157,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=11050 pred=11050",
+      "tokens": 453,
+      "n_calls": 1,
+      "exec_wall": 2.8562045097351074,
+      "cost": 12.045246284305023,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-629",
+      "category": "reasoning",
+      "arrival": 39.62970619648925,
+      "dispatch": 46.99505925178528,
+      "completion": 50.788782835006714,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=17500 pred=17500",
+      "tokens": 662,
+      "n_calls": 1,
+      "exec_wall": 3.7499847412109375,
+      "cost": 12.814076638517461,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-194",
+      "category": "reasoning",
+      "arrival": 41.00708177407665,
+      "dispatch": 49.8767294883728,
+      "completion": 52.560425996780396,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 421,
+      "n_calls": 1,
+      "exec_wall": 2.6728675365448,
+      "cost": 12.605844222703743,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-707",
+      "category": "reasoning",
+      "arrival": 42.01149499841803,
+      "dispatch": 50.33302593231201,
+      "completion": 63.066142320632935,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 12.690354585647583,
+      "cost": 22.369647322214906,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1152",
+      "category": "reasoning",
+      "arrival": 42.317992567922275,
+      "dispatch": 50.78873324394226,
+      "completion": 53.2689094543457,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=12 pred=12",
+      "tokens": 505,
+      "n_calls": 1,
+      "exec_wall": 2.453933000564575,
+      "cost": 12.213416886423428,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1250",
+      "category": "reasoning",
+      "arrival": 42.961794930707775,
+      "dispatch": 51.90268683433533,
+      "completion": 59.2921097278595,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=22 pred=22",
+      "tokens": 396,
+      "n_calls": 1,
+      "exec_wall": 7.359705448150635,
+      "cost": 17.32031479715172,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-812",
+      "category": "reasoning",
+      "arrival": 43.02717569365844,
+      "dispatch": 52.56039023399353,
+      "completion": 55.50017189979553,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=79 pred=0",
+      "tokens": 509,
+      "n_calls": 1,
+      "exec_wall": 2.9329006671905518,
+      "cost": 73.74549620613708,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-484",
+      "category": "reasoning",
+      "arrival": 43.510171786315176,
+      "dispatch": 53.26885795593262,
+      "completion": 55.95607662200928,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 544,
+      "n_calls": 1,
+      "exec_wall": 2.6635148525238037,
+      "cost": 13.8059048356941,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-113",
+      "category": "reasoning",
+      "arrival": 43.590575509890094,
+      "dispatch": 55.50003790855408,
+      "completion": 57.22064447402954,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=25 pred=25",
+      "tokens": 337,
+      "n_calls": 1,
+      "exec_wall": 1.707937240600586,
+      "cost": 14.472568964139446,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1037",
+      "category": "reasoning",
+      "arrival": 43.823731567906734,
+      "dispatch": 55.95601463317871,
+      "completion": 58.43334436416626,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 2.4606990814208984,
+      "cost": 15.924612796259526,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-820",
+      "category": "reasoning",
+      "arrival": 49.036092018933566,
+      "dispatch": 57.22058343887329,
+      "completion": 59.44377684593201,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=720 pred=720",
+      "tokens": 402,
+      "n_calls": 1,
+      "exec_wall": 2.1739273071289062,
+      "cost": 11.412684826998442,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-840",
+      "category": "reasoning",
+      "arrival": 49.8293402544837,
+      "dispatch": 58.433298110961914,
+      "completion": 61.65935397148132,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=16 pred=20",
+      "tokens": 605,
+      "n_calls": 1,
+      "exec_wall": 3.2026734352111816,
+      "cost": 73.34251371699763,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-381",
+      "category": "reasoning",
+      "arrival": 49.93514622856571,
+      "dispatch": 59.29205560684204,
+      "completion": 67.72666335105896,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=67 pred=67",
+      "tokens": 552,
+      "n_calls": 1,
+      "exec_wall": 8.390846252441406,
+      "cost": 19.171517122493245,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-722",
+      "category": "reasoning",
+      "arrival": 50.66532166829052,
+      "dispatch": 59.44371962547302,
+      "completion": 61.65941381454468,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=255 pred=255",
+      "tokens": 439,
+      "n_calls": 1,
+      "exec_wall": 2.1715736389160156,
+      "cost": 12.091592146254161,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1106",
+      "category": "reasoning",
+      "arrival": 52.00649482144176,
+      "dispatch": 61.659302949905396,
+      "completion": 63.3176691532135,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 341,
+      "n_calls": 1,
+      "exec_wall": 1.6203317642211914,
+      "cost": 12.163674331771738,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-1117",
+      "category": "reasoning",
+      "arrival": 52.689414024993596,
+      "dispatch": 61.659302949905396,
+      "completion": 63.91921424865723,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=9 pred=9",
+      "tokens": 465,
+      "n_calls": 1,
+      "exec_wall": 2.211463212966919,
+      "cost": 12.39230022366363,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-300",
+      "category": "reasoning",
+      "arrival": 52.82917383497591,
+      "dispatch": 63.06610345840454,
+      "completion": 66.42384481430054,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=78 pred=78",
+      "tokens": 387,
+      "n_calls": 1,
+      "exec_wall": 3.342743158340454,
+      "cost": 14.562170979324625,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-257",
+      "category": "reasoning",
+      "arrival": 55.589440842090696,
+      "dispatch": 63.317623138427734,
+      "completion": 65.2720398902893,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=5600 pred=2400",
+      "tokens": 426,
+      "n_calls": 1,
+      "exec_wall": 1.9471430778503418,
+      "cost": 70.74759904819861,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 304
+    },
+    {
+      "task_id": "gsm8k-820",
+      "category": "reasoning",
+      "arrival": 2.9739007835318843,
+      "dispatch": 3.005811929702759,
+      "completion": 6.118307113647461,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=720 pred=720",
+      "tokens": 468,
+      "n_calls": 1,
+      "exec_wall": 3.075350046157837,
+      "cost": 4.314406330115577,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-716",
+      "category": "reasoning",
+      "arrival": 5.002307159993311,
+      "dispatch": 5.011775493621826,
+      "completion": 11.583539724349976,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=770 pred=770",
+      "tokens": 520,
+      "n_calls": 1,
+      "exec_wall": 6.5366926193237305,
+      "cost": 7.881232564356664,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-194",
+      "category": "reasoning",
+      "arrival": 6.057212868617302,
+      "dispatch": 6.066494703292847,
+      "completion": 7.924765110015869,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 421,
+      "n_calls": 1,
+      "exec_wall": 1.8149607181549072,
+      "cost": 2.920052241398567,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-629",
+      "category": "reasoning",
+      "arrival": 7.85213681477769,
+      "dispatch": 7.872827053070068,
+      "completion": 14.037480115890503,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=17500 pred=17500",
+      "tokens": 559,
+      "n_calls": 1,
+      "exec_wall": 6.1265246868133545,
+      "cost": 7.5828433011128125,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-110",
+      "category": "reasoning",
+      "arrival": 7.869782107958437,
+      "dispatch": 7.872827053070068,
+      "completion": 10.08055853843689,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=45 pred=309",
+      "tokens": 542,
+      "n_calls": 1,
+      "exec_wall": 2.160057783126831,
+      "cost": 63.56577643047845,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-901",
+      "category": "reasoning",
+      "arrival": 8.452697926030199,
+      "dispatch": 8.476018190383911,
+      "completion": 10.782126426696777,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=1 pred=2",
+      "tokens": 453,
+      "n_calls": 1,
+      "exec_wall": 2.2876474857330322,
+      "cost": 63.46192850066658,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-190",
+      "category": "reasoning",
+      "arrival": 15.420077443147942,
+      "dispatch": 15.440370559692383,
+      "completion": 19.751880407333374,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=360 pred=360",
+      "tokens": 439,
+      "n_calls": 1,
+      "exec_wall": 4.291601657867432,
+      "cost": 5.429302964185432,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-875",
+      "category": "reasoning",
+      "arrival": 16.023570675116314,
+      "dispatch": 16.042526245117188,
+      "completion": 20.60468029975891,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 7,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=60 pred=60",
+      "tokens": 472,
+      "n_calls": 1,
+      "exec_wall": 4.551724910736084,
+      "cost": 5.761109624642597,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-650",
+      "category": "reasoning",
+      "arrival": 16.37373457126425,
+      "dispatch": 16.394022464752197,
+      "completion": 18.599623680114746,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=142 pred=142",
+      "tokens": 517,
+      "n_calls": 1,
+      "exec_wall": 2.1800174713134766,
+      "cost": 3.5183891088504953,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-812",
+      "category": "reasoning",
+      "arrival": 20.095489322259088,
+      "dispatch": 20.10275149345398,
+      "completion": 34.33056592941284,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=79 pred=79",
+      "tokens": 710,
+      "n_calls": 1,
+      "exec_wall": 14.213408470153809,
+      "cost": 16.010076607153753,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-870",
+      "category": "reasoning",
+      "arrival": 21.109089486500633,
+      "dispatch": 21.155701160430908,
+      "completion": 29.555188417434692,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 8,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=40 pred=40",
+      "tokens": 469,
+      "n_calls": 1,
+      "exec_wall": 8.349093675613403,
+      "cost": 9.61859893093406,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-257",
+      "category": "reasoning",
+      "arrival": 21.733996306888187,
+      "dispatch": 21.757529973983765,
+      "completion": 24.121357917785645,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 5,
+      "n_candidates": 8,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=5600 pred=2400",
+      "tokens": 426,
+      "n_calls": 1,
+      "exec_wall": 2.330904722213745,
+      "cost": 63.452361610897455,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-980",
+      "category": "reasoning",
+      "arrival": 22.334736692413664,
+      "dispatch": 22.35983180999756,
+      "completion": 24.222496271133423,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 450,
+      "n_calls": 1,
+      "exec_wall": 1.8404536247253418,
+      "cost": 3.012759578719759,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-309",
+      "category": "reasoning",
+      "arrival": 22.35856311264231,
+      "dispatch": 24.121305227279663,
+      "completion": 26.93920588493347,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 447,
+      "n_calls": 1,
+      "exec_wall": 2.797475814819336,
+      "cost": 5.69814277229116,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-363",
+      "category": "reasoning",
+      "arrival": 22.67644756718169,
+      "dispatch": 24.222438097000122,
+      "completion": 27.64471197128296,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=9.86",
+      "tokens": 639,
+      "n_calls": 1,
+      "exec_wall": 3.3900511264801025,
+      "cost": 66.56576440410126,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1106",
+      "category": "reasoning",
+      "arrival": 23.066320974436255,
+      "dispatch": 26.93915343284607,
+      "completion": 28.550254821777344,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 341,
+      "n_calls": 1,
+      "exec_wall": 1.580559253692627,
+      "cost": 6.336433847341088,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1072",
+      "category": "reasoning",
+      "arrival": 24.207564797854225,
+      "dispatch": 27.644652605056763,
+      "completion": 29.906941413879395,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=85 pred=85",
+      "tokens": 471,
+      "n_calls": 1,
+      "exec_wall": 2.223865032196045,
+      "cost": 6.87687661602517,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1250",
+      "category": "reasoning",
+      "arrival": 24.820235972830112,
+      "dispatch": 28.550201177597046,
+      "completion": 30.30850887298584,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=22 pred=22",
+      "tokens": 351,
+      "n_calls": 1,
+      "exec_wall": 1.712076187133789,
+      "cost": 6.365772900155728,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1084",
+      "category": "reasoning",
+      "arrival": 25.12541314582538,
+      "dispatch": 29.55515146255493,
+      "completion": 42.92850422859192,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=20 pred=20",
+      "tokens": 526,
+      "n_calls": 1,
+      "exec_wall": 13.327822208404541,
+      "cost": 19.11809108276654,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1118",
+      "category": "reasoning",
+      "arrival": 28.785683870028564,
+      "dispatch": 29.906904697418213,
+      "completion": 32.72146487236023,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=5 pred=2",
+      "tokens": 575,
+      "n_calls": 1,
+      "exec_wall": 2.7829196453094482,
+      "cost": 65.37328100233167,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-381",
+      "category": "reasoning",
+      "arrival": 30.147329595545465,
+      "dispatch": 30.30846619606018,
+      "completion": 31.91596031188965,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=67 pred=67",
+      "tokens": 338,
+      "n_calls": 1,
+      "exec_wall": 1.5933253765106201,
+      "cost": 2.6136307163441836,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1152",
+      "category": "reasoning",
+      "arrival": 31.063274483758473,
+      "dispatch": 31.915908336639404,
+      "completion": 35.486281633377075,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=12 pred=12",
+      "tokens": 485,
+      "n_calls": 1,
+      "exec_wall": 3.5382893085479736,
+      "cost": 5.635507149618602,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-43",
+      "category": "reasoning",
+      "arrival": 31.18430352092155,
+      "dispatch": 32.721407413482666,
+      "completion": 35.73825407028198,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=48 pred=240",
+      "tokens": 582,
+      "n_calls": 1,
+      "exec_wall": 3.015108585357666,
+      "cost": 66.00895054936043,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1315",
+      "category": "reasoning",
+      "arrival": 31.669265765408333,
+      "dispatch": 34.330530881881714,
+      "completion": 44.79509949684143,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=5 pred=5",
+      "tokens": 479,
+      "n_calls": 1,
+      "exec_wall": 10.451332569122314,
+      "cost": 14.323333731433097,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-754",
+      "category": "reasoning",
+      "arrival": 32.81293662849613,
+      "dispatch": 35.486223220825195,
+      "completion": 40.308053493499756,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=89 pred=89",
+      "tokens": 633,
+      "n_calls": 1,
+      "exec_wall": 4.806706666946411,
+      "cost": 9.077616865003623,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-451",
+      "category": "reasoning",
+      "arrival": 35.457286027087385,
+      "dispatch": 35.738197326660156,
+      "completion": 38.597354888916016,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=11050 pred=170",
+      "tokens": 560,
+      "n_calls": 1,
+      "exec_wall": 2.8110604286193848,
+      "cost": 64.54006886182863,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-912",
+      "category": "reasoning",
+      "arrival": 38.26104462789333,
+      "dispatch": 38.597307443618774,
+      "completion": 40.913246631622314,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=6 pred=7.5",
+      "tokens": 484,
+      "n_calls": 1,
+      "exec_wall": 2.2688040733337402,
+      "cost": 63.86220200372899,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1226",
+      "category": "reasoning",
+      "arrival": 38.771645046946375,
+      "dispatch": 40.30800437927246,
+      "completion": 43.837092876434326,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=90 pred=90",
+      "tokens": 506,
+      "n_calls": 1,
+      "exec_wall": 3.509852886199951,
+      "cost": 6.330447829487952,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1117",
+      "category": "reasoning",
+      "arrival": 39.06187123760576,
+      "dispatch": 40.91318106651306,
+      "completion": 43.181138038635254,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=9 pred=9",
+      "tokens": 465,
+      "n_calls": 1,
+      "exec_wall": 2.2405309677124023,
+      "cost": 5.281766801029496,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1167",
+      "category": "reasoning",
+      "arrival": 39.578779150433874,
+      "dispatch": 42.92845964431763,
+      "completion": 50.29444980621338,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=120 pred=120",
+      "tokens": 383,
+      "n_calls": 1,
+      "exec_wall": 7.3486714363098145,
+      "cost": 11.673170655779504,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1063",
+      "category": "reasoning",
+      "arrival": 39.71198187188658,
+      "dispatch": 43.18108248710632,
+      "completion": 45.29930138587952,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "no-number-in-answer",
+      "tokens": 463,
+      "n_calls": 1,
+      "exec_wall": 2.0878193378448486,
+      "cost": 66.74481951399294,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-540",
+      "category": "reasoning",
+      "arrival": 40.23637037325245,
+      "dispatch": 43.837039947509766,
+      "completion": 47.31608986854553,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=39 pred=4.33",
+      "tokens": 508,
+      "n_calls": 1,
+      "exec_wall": 3.4772305488586426,
+      "cost": 68.34971949529309,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-865",
+      "category": "reasoning",
+      "arrival": 41.20277498557624,
+      "dispatch": 44.7950439453125,
+      "completion": 57.353126525878906,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 540,
+      "n_calls": 1,
+      "exec_wall": 12.524792671203613,
+      "cost": 17.500351540302667,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-385",
+      "category": "reasoning",
+      "arrival": 41.4782276738173,
+      "dispatch": 45.29924535751343,
+      "completion": 47.568641901016235,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=16 pred=16",
+      "tokens": 529,
+      "n_calls": 1,
+      "exec_wall": 2.2673938274383545,
+      "cost": 7.412914227198934,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-923",
+      "category": "reasoning",
+      "arrival": 41.502768226682896,
+      "dispatch": 47.31603980064392,
+      "completion": 50.698803663253784,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=2 pred=2",
+      "tokens": 499,
+      "n_calls": 1,
+      "exec_wall": 3.3363606929779053,
+      "cost": 10.443535436570889,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-13",
+      "category": "reasoning",
+      "arrival": 42.43196557649429,
+      "dispatch": 47.56858730316162,
+      "completion": 50.49682354927063,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=18 pred=20",
+      "tokens": 565,
+      "n_calls": 1,
+      "exec_wall": 2.916059970855713,
+      "cost": 69.47735797277633,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-915",
+      "category": "reasoning",
+      "arrival": 45.21913396841391,
+      "dispatch": 50.29439949989319,
+      "completion": 59.21732950210571,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=23 pred=23",
+      "tokens": 441,
+      "n_calls": 1,
+      "exec_wall": 8.915854454040527,
+      "cost": 15.100695533691805,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-676",
+      "category": "reasoning",
+      "arrival": 45.80834147488747,
+      "dispatch": 50.49676871299744,
+      "completion": 54.07543754577637,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 641,
+      "n_calls": 1,
+      "exec_wall": 3.549018383026123,
+      "cost": 9.869596070888896,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1037",
+      "category": "reasoning",
+      "arrival": 46.57563046006175,
+      "dispatch": 50.69876503944397,
+      "completion": 52.814202308654785,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 402,
+      "n_calls": 1,
+      "exec_wall": 2.111469268798828,
+      "cost": 7.2435718485930325,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-751",
+      "category": "reasoning",
+      "arrival": 47.56803101373301,
+      "dispatch": 52.814149618148804,
+      "completion": 55.386470079422,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=43 pred=43",
+      "tokens": 475,
+      "n_calls": 1,
+      "exec_wall": 2.5683884620666504,
+      "cost": 9.005939065688985,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-300",
+      "category": "reasoning",
+      "arrival": 47.99183711680029,
+      "dispatch": 54.075382709503174,
+      "completion": 55.739760398864746,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=78 pred=78",
+      "tokens": 420,
+      "n_calls": 1,
+      "exec_wall": 1.6144921779632568,
+      "cost": 8.797923282064456,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-722",
+      "category": "reasoning",
+      "arrival": 50.08949551994131,
+      "dispatch": 55.38643503189087,
+      "completion": 57.55566954612732,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=255 pred=255",
+      "tokens": 439,
+      "n_calls": 1,
+      "exec_wall": 2.130990743637085,
+      "cost": 8.56367402618601,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-547",
+      "category": "reasoning",
+      "arrival": 51.8943720017881,
+      "dispatch": 55.73972535133362,
+      "completion": 57.50479078292847,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=81 pred=81",
+      "tokens": 429,
+      "n_calls": 1,
+      "exec_wall": 1.7544796466827393,
+      "cost": 6.682918781140367,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-840",
+      "category": "reasoning",
+      "arrival": 51.959957372877426,
+      "dispatch": 57.353084325790405,
+      "completion": 72.42582035064697,
+      "coalition": [
+        4
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=16 pred=20",
+      "tokens": 712,
+      "n_calls": 1,
+      "exec_wall": 15.063093185424805,
+      "cost": 82.24586297776955,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-888",
+      "category": "reasoning",
+      "arrival": 52.42576990061495,
+      "dispatch": 57.504751205444336,
+      "completion": 58.86463713645935,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 364,
+      "n_calls": 1,
+      "exec_wall": 1.3278367519378662,
+      "cost": 7.3488672358443985,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-772",
+      "category": "reasoning",
+      "arrival": 52.43544953463352,
+      "dispatch": 57.55561852455139,
+      "completion": 60.82978296279907,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=50 pred=50",
+      "tokens": 498,
+      "n_calls": 1,
+      "exec_wall": 3.226701259613037,
+      "cost": 9.639333428165553,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-113",
+      "category": "reasoning",
+      "arrival": 53.63470509659438,
+      "dispatch": 58.86458992958069,
+      "completion": 60.57729911804199,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "no-number-in-answer",
+      "tokens": 398,
+      "n_calls": 1,
+      "exec_wall": 1.6780431270599365,
+      "cost": 67.93759402144761,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-496",
+      "category": "reasoning",
+      "arrival": 53.92026092690236,
+      "dispatch": 59.21729373931885,
+      "completion": 69.16836547851562,
+      "coalition": [
+        5
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 3,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=38 pred=38",
+      "tokens": 446,
+      "n_calls": 1,
+      "exec_wall": 9.921084880828857,
+      "cost": 16.363104551613265,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1132",
+      "category": "reasoning",
+      "arrival": 54.563475225977754,
+      "dispatch": 60.577237606048584,
+      "completion": 62.892616987228394,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": false,
+      "success_specialist": false,
+      "grade_detail": "gold=45000 pred=22500",
+      "tokens": 483,
+      "n_calls": 1,
+      "exec_wall": 2.2900164127349854,
+      "cost": 69.53664176125064,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1230",
+      "category": "reasoning",
+      "arrival": 54.64255749567459,
+      "dispatch": 60.82972502708435,
+      "completion": 64.9542829990387,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=440 pred=440",
+      "tokens": 575,
+      "n_calls": 1,
+      "exec_wall": 4.0996294021606445,
+      "cost": 11.749225503364109,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-351",
+      "category": "reasoning",
+      "arrival": 55.64904815527366,
+      "dispatch": 62.89257216453552,
+      "completion": 65.40652394294739,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=10 pred=10",
+      "tokens": 532,
+      "n_calls": 1,
+      "exec_wall": 2.470613718032837,
+      "cost": 11.087475787673727,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-707",
+      "category": "reasoning",
+      "arrival": 58.799461803487624,
+      "dispatch": 64.95424294471741,
+      "completion": 69.3688416481018,
+      "coalition": [
+        6
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=8 pred=8",
+      "tokens": 549,
+      "n_calls": 1,
+      "exec_wall": 4.388603925704956,
+      "cost": 11.941879844614183,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-1007",
+      "category": "reasoning",
+      "arrival": 59.87779287656642,
+      "dispatch": 65.40647602081299,
+      "completion": 67.86512637138367,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=34 pred=34",
+      "tokens": 509,
+      "n_calls": 1,
+      "exec_wall": 2.457153797149658,
+      "cost": 9.25983349481725,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    },
+    {
+      "task_id": "gsm8k-484",
+      "category": "reasoning",
+      "arrival": 60.79777204982691,
+      "dispatch": 67.86508679389954,
+      "completion": 70.17095398902893,
+      "coalition": [
+        7
+      ],
+      "coalition_roles": [
+        "reasoner"
+      ],
+      "candidate_index": 4,
+      "n_candidates": 5,
+      "success": true,
+      "success_specialist": true,
+      "grade_detail": "gold=240 pred=240",
+      "tokens": 544,
+      "n_calls": 1,
+      "exec_wall": 2.2733893394470215,
+      "cost": 10.73318193920202,
+      "error": "",
+      "served": true,
+      "pressure": "high",
+      "allocator": "singleE",
+      "seed": 305
+    }
+  ]
+}

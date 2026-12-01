@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\caption{Key features, studied setup assumptions, and scope limits of representative systems.}
+\label{tab:related}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.18\textwidth}>{\raggedright\arraybackslash}p{.25\textwidth}>{\raggedright\arraybackslash}p{.23\textwidth}>{\raggedright\arraybackslash}p{.26\textwidth}}
+\hline
+Work & Key features & Assumptions & Limitations / scope \\
+\hline
+AutoGen~\cite{wu2024autogen} & Programmable conversations & Configured agents and interaction patterns & Orchestration, not arrival-aware allocation \\
+MetaGPT~\cite{hong2024metagpt} & Roles and standard procedures & Software roles and shared workflow artifacts & Software-engineering workflow focus \\
+AgentPrune~\cite{zhang2025agentprune} & Token/cost-aware message pruning & A communication graph to prune & Existing-team optimization \\
+RouteLLM~\cite{ong2025routellm} & Quality/cost model routing & Strong/weak models and preference data & Per-query choice, not role reservation \\
+AFlow~\cite{zhang2025aflow} & Feedback-driven workflow search & Executable workflows and evaluation feedback & Workflow search, not queue evolution \\
+Chain of Agents~\cite{zhang2024chainagents} & Segmented evidence exchange & Workers read segments; manager aggregates & Long-context processing focus \\
+SGLang~\cite{zheng2024sglang} & KV reuse; structured decoding & Programs executed through its runtime & Serving efficiency, not team-value estimation \\
+This work & Shared capacity; failure--delay--token cost; information bound & Serial protocol; known evidence views & Controlled task sets and model pool \\
+\hline
+\end{tabular}
+\end{table}

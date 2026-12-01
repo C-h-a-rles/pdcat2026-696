@@ -1,0 +1,71 @@
+{
+  "prompt_version": "1b193cea9111",
+  "protocol": "serial",
+  "seeds": [
+    301,
+    302,
+    303,
+    304,
+    305
+  ],
+  "tier_of_instance": [
+    0,
+    0,
+    1,
+    2
+  ],
+  "models": [
+    "Qwen2.5-14B-Instruct-AWQ",
+    "Qwen2.5-3B-Instruct-AWQ",
+    "Qwen2.5-1.5B-Instruct-AWQ"
+  ],
+  "arrival_rates": {
+    "low": 0.5237273469654771,
+    "midlow": 0.5984690605538907,
+    "medium": 0.6732107741423043,
+    "high": 0.8226942013191318
+  },
+  "failure_weight": 60,
+  "time_weight": 1,
+  "token_weight": 0.0025,
+  "max_agent_calls": 5,
+  "max_tokens_per_call": 640,
+  "max_total_tokens_between_calls": 16000,
+  "scheduler_cutoff_after_last_arrival_seconds": 900,
+  "poll_seconds": 0.05,
+  "request_timeout_seconds": 300,
+  "max_retries": 2,
+  "temperature": 0,
+  "request_seed": 20261002,
+  "reasoner_slots": 4,
+  "logical_slots": 24,
+  "hardware": "operator-reported modified AutoDL RTX 4080S; 32GB VRAM",
+  "missing_metadata": [
+    "historical vLLM version",
+    "batching flags",
+    "memory-allocation flags",
+    "driver version"
+  ],
+  "queue_threshold_grid": [
+    0,
+    6,
+    12,
+    24,
+    "infinity"
+  ],
+  "tier_endpoints": [
+    {
+      "url": "http://127.0.0.1:8000/v1",
+      "model": "qwen2.5-14b-instruct-awq"
+    },
+    {
+      "url": "http://127.0.0.1:8001/v1",
+      "model": "qwen2.5-3b-instruct-awq"
+    },
+    {
+      "url": "http://127.0.0.1:8002/v1",
+      "model": "qwen2.5-1.5b-instruct-awq"
+    }
+  ],
+  "rule_control": "FleetRule(infinity,infinity), identical policy to rinfxinf but separately executed"
+}

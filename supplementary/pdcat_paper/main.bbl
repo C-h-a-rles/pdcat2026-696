@@ -1,0 +1,146 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{agrawal2024sarathi}
+Agrawal, A., et~al.: Taming throughput-latency tradeoff in {LLM} inference with
+  {Sarathi-Serve}. In: 18th USENIX Symposium on Operating Systems Design and
+  Implementation. USENIX Association (2024)
+
+\bibitem{chang2025hybrid}
+Chang, K., Shi, Y., Wang, C., Zhou, H., Hu, C., Liu, X., Luo, Y., Ge, Y., Xiao,
+  T., Zhu, J.: Step-level verifier-guided hybrid test-time scaling for large
+  language models. In: Proceedings of the 2025 Conference on Empirical Methods
+  in Natural Language Processing. pp. 18462--18477. Association for
+  Computational Linguistics (2025). \doi{10.18653/v1/2025.emnlp-main.931}
+
+\bibitem{chen2024reconcile}
+Chen, J., Saha, S., Bansal, M.: {ReConcile}: Round-table conference improves
+  reasoning via consensus among diverse {LLMs}. In: Proceedings of the 62nd
+  Annual Meeting of the Association for Computational Linguistics (Volume 1:
+  Long Papers). pp. 7066--7085. Association for Computational Linguistics
+  (2024). \doi{10.18653/v1/2024.acl-long.381}
+
+\bibitem{chen2024frugalgpt}
+Chen, L., Zaharia, M., Zou, J.: {FrugalGPT}: How to use large language models
+  while reducing cost and improving performance. Transactions on Machine
+  Learning Research  (2024), \url{https://openreview.net/forum?id=cSimKw5p6R}
+
+\bibitem{chen2024agentverse}
+Chen, W., et~al.: {AgentVerse}: Facilitating multi-agent collaboration and
+  exploring emergent behaviors. In: International Conference on Learning
+  Representations (2024)
+
+\bibitem{du2024debate}
+Du, Y., Li, S., Torralba, A., Tenenbaum, J.B., Mordatch, I.: Improving
+  factuality and reasoning in language models through multiagent debate. In:
+  Proceedings of the 41st International Conference on Machine Learning.
+  Proceedings of Machine Learning Research, vol.~235, pp. 11733--11763. PMLR
+  (2024)
+
+\bibitem{duan2024muxserve}
+Duan, J., Lu, R., Duanmu, H., Li, X., Zhang, X., Lin, D., Stoica, I., Zhang,
+  H.: {MuxServe}: Flexible spatial-temporal multiplexing for multiple {LLM}
+  serving. In: Proceedings of the 41st International Conference on Machine
+  Learning. Proceedings of Machine Learning Research, vol.~235, pp.
+  11905--11917. PMLR (2024),
+  \url{https://proceedings.mlr.press/v235/duan24a.html}
+
+\bibitem{hong2024metagpt}
+Hong, S., et~al.: {MetaGPT}: Meta programming for a multi-agent collaborative
+  framework. In: International Conference on Learning Representations (2024)
+
+\bibitem{li2024moreagents}
+Li, J., Zhang, Q., Yu, Y., Fu, Q., Ye, D.: More agents is all you need.
+  Transactions on Machine Learning Research  (2024)
+
+\bibitem{lin2024parrot}
+Lin, C., Han, Z., Zhang, C., Yang, Y., Yang, F., Chen, C., Qiu, L.: {Parrot}:
+  Efficient serving of {LLM}-based applications with semantic variable. In:
+  18th USENIX Symposium on Operating Systems Design and Implementation. USENIX
+  Association (2024),
+  \url{https://www.usenix.org/conference/osdi24/presentation/lin-chaofan}
+
+\bibitem{muennighoff2025s1}
+Muennighoff, N., Yang, Z., Shi, W., Li, X.L., Fei-Fei, L., Hajishirzi, H.,
+  Zettlemoyer, L., Liang, P., Cand{\`e}s, E., Hashimoto, T.: s1: Simple
+  test-time scaling. In: Proceedings of the 2025 Conference on Empirical
+  Methods in Natural Language Processing. pp. 20275--20321. Association for
+  Computational Linguistics (2025). \doi{10.18653/v1/2025.emnlp-main.1025}
+
+\bibitem{ong2025routellm}
+Ong, I., et~al.: {RouteLLM}: Learning to route {LLMs} from preference data. In:
+  International Conference on Learning Representations (2025)
+
+\bibitem{qian2024chatdev}
+Qian, C., et~al.: {ChatDev}: Communicative agents for software development. In:
+  Proceedings of the 62nd Annual Meeting of the Association for Computational
+  Linguistics (Volume 1: Long Papers). pp. 15174--15186. Association for
+  Computational Linguistics (2024). \doi{10.18653/v1/2024.acl-long.810}
+
+\bibitem{snell2025compute}
+Snell, C., Lee, J., Xu, K., Kumar, A.: Scaling {LLM} test-time compute
+  optimally can be more effective than scaling parameters for reasoning. In:
+  International Conference on Learning Representations (2025)
+
+\bibitem{sun2024llumnix}
+Sun, B., Huang, Z., Zhao, H., Xiao, W., Zhang, X., Li, Y., Lin, W.: {Llumnix}:
+  Dynamic scheduling for large language model serving. In: 18th USENIX
+  Symposium on Operating Systems Design and Implementation. USENIX Association
+  (2024)
+
+\bibitem{wang2025moa}
+Wang, J., Wang, J., Athiwaratkun, B., Zhang, C., Zou, J.: Mixture-of-agents
+  enhances large language model capabilities. In: International Conference on
+  Learning Representations (2025)
+
+\bibitem{wang2023selfconsistency}
+Wang, X., et~al.: Self-consistency improves chain of thought reasoning in
+  language models. In: International Conference on Learning Representations
+  (2023)
+
+\bibitem{wang2025agentdropout}
+Wang, Z., Wang, Y., Liu, X., Ding, L., Zhang, M., Liu, J., Zhang, M.:
+  {AgentDropout}: Dynamic agent elimination for token-efficient and
+  high-performance {LLM}-based multi-agent collaboration. In: Proceedings of
+  the 63rd Annual Meeting of the Association for Computational Linguistics
+  (Volume 1: Long Papers). pp. 24013--24035. Association for Computational
+  Linguistics (2025). \doi{10.18653/v1/2025.acl-long.1170}
+
+\bibitem{wu2024autogen}
+Wu, Q., et~al.: {AutoGen}: Enabling next-gen {LLM} applications via multi-agent
+  conversations. In: Conference on Language Modeling (2024)
+
+\bibitem{zhang2025agentprune}
+Zhang, G., et~al.: Cut the crap: An economical communication pipeline for
+  {LLM}-based multi-agent systems. In: International Conference on Learning
+  Representations (2025)
+
+\bibitem{zhang2025aflow}
+Zhang, J., et~al.: {AFlow}: Automating agentic workflow generation. In:
+  International Conference on Learning Representations (2025)
+
+\bibitem{zhang2024chainagents}
+Zhang, Y., Sun, R., Chen, Y., Pfister, T., Zhang, R., Ar{\i}k, S.{\"O}.: Chain
+  of agents: Large language models collaborating on long-context tasks. In:
+  Advances in Neural Information Processing Systems. vol.~37 (2024).
+  \doi{10.52202/079017-4202}
+
+\bibitem{zheng2024sglang}
+Zheng, L., et~al.: {SGLang}: Efficient execution of structured language model
+  programs. In: Advances in Neural Information Processing Systems. vol.~37
+  (2024)
+
+\bibitem{zhong2024distserve}
+Zhong, Y., et~al.: {DistServe}: Disaggregating prefill and decoding for
+  goodput-optimized large language model serving. In: 18th USENIX Symposium on
+  Operating Systems Design and Implementation. USENIX Association (2024)
+
+\bibitem{zhuge2024gptswarm}
+Zhuge, M., Wang, W., Kirsch, L., Faccio, F., Khizbullin, D., Schmidhuber, J.:
+  {GPTSwarm}: Language agents as optimizable graphs. In: Proceedings of the
+  41st International Conference on Machine Learning. Proceedings of Machine
+  Learning Research, vol.~235, pp. 62743--62767. PMLR (2024)
+
+\end{thebibliography}

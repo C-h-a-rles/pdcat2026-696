@@ -1,0 +1,55 @@
+{
+  "n_train": 608,
+  "n_val": 224,
+  "feature_permutations": [
+    {
+      "kind": "cgat",
+      "block": "partition",
+      "pick_flip": 0.30357142857142855,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    },
+    {
+      "kind": "cgat",
+      "block": "pressure",
+      "pick_flip": 0.16517857142857142,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    },
+    {
+      "kind": "cgat",
+      "block": "candidate_prior",
+      "pick_flip": 0.07142857142857142,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    },
+    {
+      "kind": "cgat",
+      "block": "candidate_composition",
+      "pick_flip": 0.33482142857142855,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    },
+    {
+      "kind": "hgnn",
+      "block": "partition",
+      "pick_flip": 0.20089285714285715,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    },
+    {
+      "kind": "hgnn",
+      "block": "pressure",
+      "pick_flip": 0.28125,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    },
+    {
+      "kind": "hgnn",
+      "block": "candidate_prior",
+      "pick_flip": 0.03571428571428571,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    },
+    {
+      "kind": "hgnn",
+      "block": "candidate_composition",
+      "pick_flip": 0.17410714285714285,
+      "scope": "single fixed permutation; validation-state perturbation, not causal importance"
+    }
+  ]
+}
+[('mlp', 0.45110559463500977, 1.058411955833435), ('cgat', 0.30175670981407166, 2.730756998062134), ('hgnn', 0.3113057315349579, 2.960129976272583)]

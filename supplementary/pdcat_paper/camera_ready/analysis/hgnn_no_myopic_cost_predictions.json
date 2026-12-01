@@ -1,0 +1,3399 @@
+[
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 41.05071258544922,
+    "observed_objective": 14.490523338317871,
+    "candidate_predictions": [
+      47.27060317993164,
+      51.55349349975586,
+      49.054996490478516,
+      41.05071258544922,
+      42.19445037841797
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 39.97883224487305,
+    "observed_objective": 25.224027633666992,
+    "candidate_predictions": [
+      29.608219146728516,
+      39.97883224487305,
+      45.65117645263672,
+      43.38063430786133,
+      30.59372329711914
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 57.5111083984375,
+    "observed_objective": 82.60504150390625,
+    "candidate_predictions": [
+      51.88881301879883,
+      54.62657165527344,
+      61.15693283081055,
+      56.383018493652344,
+      57.5111083984375
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 42.12734603881836,
+    "observed_objective": 30.63776206970215,
+    "candidate_predictions": [
+      16.922500610351562,
+      42.12734603881836,
+      30.264801025390625,
+      18.85481834411621,
+      36.006988525390625
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 54.57665252685547,
+    "observed_objective": 32.36776351928711,
+    "candidate_predictions": [
+      42.228759765625,
+      37.003604888916016,
+      48.61661148071289,
+      54.57665252685547,
+      49.97607421875
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 46.13055419921875,
+    "observed_objective": 21.470535278320312,
+    "candidate_predictions": [
+      31.81958770751953,
+      33.29491424560547,
+      42.911407470703125,
+      49.920169830322266,
+      46.13055419921875
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 71.02430725097656,
+    "observed_objective": 77.64674377441406,
+    "candidate_predictions": [
+      63.88163757324219,
+      69.80702209472656,
+      76.08345031738281,
+      71.02430725097656,
+      77.09959411621094
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 76.26971435546875,
+    "observed_objective": 92.70845031738281,
+    "candidate_predictions": [
+      63.90044021606445,
+      70.79822540283203,
+      77.59483337402344,
+      64.45629119873047,
+      76.26971435546875
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 72.70466613769531,
+    "observed_objective": 39.3973503112793,
+    "candidate_predictions": [
+      72.70466613769531,
+      70.29756927490234,
+      75.57698822021484,
+      68.37405395507812,
+      65.8713607788086
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 67.63998413085938,
+    "observed_objective": 47.4373779296875,
+    "candidate_predictions": [
+      54.2701301574707,
+      56.156150817871094,
+      63.22666549682617,
+      67.63998413085938,
+      67.39073181152344
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 105.6463394165039,
+    "observed_objective": 92.52754974365234,
+    "candidate_predictions": [
+      102.05596923828125,
+      93.01593017578125,
+      98.66724395751953,
+      94.13700103759766,
+      105.6463394165039
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 91.05818939208984,
+    "observed_objective": 46.11735153198242,
+    "candidate_predictions": [
+      95.34774780273438,
+      91.05818939208984,
+      96.60885620117188,
+      104.00977325439453,
+      96.28303527832031
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 92.0851058959961,
+    "observed_objective": 117.82499694824219,
+    "candidate_predictions": [
+      98.68917846679688,
+      94.56956481933594,
+      92.0851058959961,
+      96.60034942626953,
+      98.08831787109375
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 71.45471954345703,
+    "observed_objective": 47.93264389038086,
+    "candidate_predictions": [
+      79.6225814819336,
+      71.45471954345703,
+      72.06758117675781,
+      77.7625732421875,
+      80.57010650634766
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 76.3313980102539,
+    "observed_objective": 71.96400451660156,
+    "candidate_predictions": [
+      69.16987609863281,
+      80.57232666015625,
+      74.53301239013672,
+      76.3313980102539,
+      68.6989974975586
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 45.62047576904297,
+    "observed_objective": 21.11358642578125,
+    "candidate_predictions": [
+      35.75346374511719,
+      45.62047576904297,
+      51.203338623046875,
+      47.35944747924805,
+      34.3660888671875
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 55.823665618896484,
+    "observed_objective": 13.264497756958008,
+    "candidate_predictions": [
+      47.368717193603516,
+      53.54761505126953,
+      59.550453186035156,
+      55.823665618896484,
+      47.21005630493164
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 37.98325729370117,
+    "observed_objective": 17.269914627075195,
+    "candidate_predictions": [
+      37.98325729370117,
+      47.88158416748047,
+      53.51083755493164,
+      51.36279296875,
+      37.57151412963867
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 56.540889739990234,
+    "observed_objective": 96.39833068847656,
+    "candidate_predictions": [
+      48.315555572509766,
+      56.540889739990234,
+      50.62054443359375,
+      32.26463317871094,
+      38.074092864990234
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 53.58365249633789,
+    "observed_objective": 36.85905075073242,
+    "candidate_predictions": [
+      47.78389358520508,
+      63.01896667480469,
+      53.58365249633789,
+      59.36589050292969,
+      63.25566101074219
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 62.31553649902344,
+    "observed_objective": 38.79085159301758,
+    "candidate_predictions": [
+      62.1295280456543,
+      61.142677307128906,
+      64.32593536376953,
+      62.31553649902344,
+      65.14336395263672
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 52.64336395263672,
+    "observed_objective": 35.179656982421875,
+    "candidate_predictions": [
+      52.64336395263672,
+      63.514347076416016,
+      58.284217834472656,
+      40.896846771240234,
+      60.798614501953125
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 93.7251968383789,
+    "observed_objective": 91.3991928100586,
+    "candidate_predictions": [
+      93.87056732177734,
+      94.9872817993164,
+      93.7251968383789,
+      96.45060729980469,
+      96.87747192382812
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 59.38990783691406,
+    "observed_objective": 47.937713623046875,
+    "candidate_predictions": [
+      42.847103118896484,
+      52.5520133972168,
+      59.38990783691406,
+      45.844478607177734,
+      57.785789489746094
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 49.8253288269043,
+    "observed_objective": 32.9859504699707,
+    "candidate_predictions": [
+      49.8253288269043,
+      59.62251281738281,
+      73.33294677734375,
+      62.84748840332031,
+      35.066322326660156
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 117.88865661621094,
+    "observed_objective": 87.79268646240234,
+    "candidate_predictions": [
+      109.24006652832031,
+      113.47608947753906,
+      113.45479583740234,
+      117.88865661621094,
+      117.56661987304688
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 56.955230712890625,
+    "observed_objective": 41.4359130859375,
+    "candidate_predictions": [
+      65.85211181640625,
+      56.65513229370117,
+      56.955230712890625,
+      64.53176879882812,
+      65.66323852539062
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 82.43077087402344,
+    "observed_objective": 96.06341552734375,
+    "candidate_predictions": [
+      82.43077087402344,
+      84.1363754272461,
+      95.08023834228516,
+      90.00193786621094,
+      74.83969116210938
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 32.82411575317383,
+    "observed_objective": 4.689061641693115,
+    "candidate_predictions": [
+      31.639076232910156,
+      41.76881790161133,
+      47.51699447631836,
+      45.68098449707031,
+      32.82411575317383
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 1,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 52.89182662963867,
+    "observed_objective": 21.092134475708008,
+    "candidate_predictions": [
+      41.263832092285156,
+      52.89182662963867,
+      59.671993255615234,
+      47.747920989990234,
+      59.87513732910156,
+      65.29790496826172,
+      57.05025863647461
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 44.16346740722656,
+    "observed_objective": 15.207486152648926,
+    "candidate_predictions": [
+      33.02153396606445,
+      44.16346740722656,
+      50.481597900390625,
+      48.0015983581543,
+      31.73007583618164
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 23.416101455688477,
+    "observed_objective": 28.528223037719727,
+    "candidate_predictions": [
+      23.416101455688477,
+      41.34762191772461,
+      50.919700622558594,
+      26.74931526184082,
+      48.651283264160156
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 70.35778045654297,
+    "observed_objective": 99.16519165039062,
+    "candidate_predictions": [
+      63.82383728027344,
+      70.35778045654297,
+      67.5369644165039,
+      72.70570373535156,
+      64.68440246582031
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 32.79997253417969,
+    "observed_objective": 10.50322437286377,
+    "candidate_predictions": [
+      31.945005416870117,
+      40.23734664916992,
+      29.92875862121582,
+      32.79997253417969,
+      31.193897247314453
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 27.103668212890625,
+    "observed_objective": 13.439416885375977,
+    "candidate_predictions": [
+      2.8533146381378174,
+      19.460708618164062,
+      30.42205238342285,
+      2.980571985244751,
+      27.103668212890625
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 42.3048095703125,
+    "observed_objective": 74.6350326538086,
+    "candidate_predictions": [
+      26.30830192565918,
+      37.23390579223633,
+      47.05156707763672,
+      21.119667053222656,
+      42.3048095703125
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 29.583284378051758,
+    "observed_objective": 78.91613006591797,
+    "candidate_predictions": [
+      27.109777450561523,
+      29.583284378051758,
+      50.94895935058594,
+      38.75936508178711,
+      45.02783966064453
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 25.02012825012207,
+    "observed_objective": 12.514639854431152,
+    "candidate_predictions": [
+      25.02012825012207,
+      29.040250778198242,
+      45.34170913696289,
+      24.140762329101562,
+      33.901206970214844
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 8.174417495727539,
+    "observed_objective": 16.938655853271484,
+    "candidate_predictions": [
+      -7.370806694030762,
+      8.174417495727539,
+      33.06553268432617,
+      9.777581214904785,
+      -30.021751403808594
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 46.49919128417969,
+    "observed_objective": 16.561891555786133,
+    "candidate_predictions": [
+      42.24278259277344,
+      46.49919128417969,
+      62.15666580200195,
+      52.497230529785156,
+      42.51110076904297
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 86.36417388916016,
+    "observed_objective": 71.77828979492188,
+    "candidate_predictions": [
+      82.63338470458984,
+      83.75601196289062,
+      92.14508819580078,
+      92.71831512451172,
+      86.36417388916016
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 96.11503601074219,
+    "observed_objective": 29.45425796508789,
+    "candidate_predictions": [
+      102.1760482788086,
+      96.11503601074219,
+      100.92355346679688,
+      113.21940612792969,
+      103.96412658691406
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 54.94080352783203,
+    "observed_objective": 10.562456130981445,
+    "candidate_predictions": [
+      45.49370574951172,
+      53.12263488769531,
+      59.71877670288086,
+      54.94080352783203,
+      45.63108825683594
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 50.378639221191406,
+    "observed_objective": 23.76807403564453,
+    "candidate_predictions": [
+      45.033382415771484,
+      50.378639221191406,
+      47.68970489501953,
+      38.25648498535156,
+      36.986942291259766
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 77.7248764038086,
+    "observed_objective": 70.06961059570312,
+    "candidate_predictions": [
+      77.61090850830078,
+      77.82981872558594,
+      85.6040267944336,
+      78.95398712158203,
+      77.7248764038086
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 7,
+    "candidate_count": 8,
+    "picked": 0,
+    "predicted_objective": 80.85446166992188,
+    "observed_objective": 82.13533020019531,
+    "candidate_predictions": [
+      35.53614807128906,
+      54.76775360107422,
+      42.9915657043457,
+      47.277767181396484,
+      36.534793853759766,
+      88.5123291015625,
+      46.58713150024414,
+      80.85446166992188
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 56.203155517578125,
+    "observed_objective": 89.63176727294922,
+    "candidate_predictions": [
+      49.84038543701172,
+      56.00429153442383,
+      63.052207946777344,
+      56.203155517578125,
+      42.31640625
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 49.97370147705078,
+    "observed_objective": 29.164979934692383,
+    "candidate_predictions": [
+      36.7143669128418,
+      43.01605987548828,
+      49.924652099609375,
+      57.96385955810547,
+      49.97370147705078
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 56.05794906616211,
+    "observed_objective": 35.21846008300781,
+    "candidate_predictions": [
+      44.36936569213867,
+      43.285457611083984,
+      52.71753692626953,
+      61.85325241088867,
+      56.05794906616211
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 71.09564208984375,
+    "observed_objective": 40.09491729736328,
+    "candidate_predictions": [
+      73.62557220458984,
+      75.7005615234375,
+      79.94230651855469,
+      71.09564208984375,
+      78.06060028076172
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 77.1806640625,
+    "observed_objective": 104.82327270507812,
+    "candidate_predictions": [
+      72.82759857177734,
+      76.10065460205078,
+      80.54360961914062,
+      64.23037719726562,
+      77.1806640625
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 106.70088195800781,
+    "observed_objective": 122.16619110107422,
+    "candidate_predictions": [
+      103.66940307617188,
+      101.26036071777344,
+      106.70088195800781,
+      106.83394622802734,
+      104.76680755615234
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 68.6656265258789,
+    "observed_objective": 117.14463806152344,
+    "candidate_predictions": [
+      68.6656265258789,
+      71.21774291992188,
+      77.15754699707031,
+      73.37399291992188,
+      63.05247116088867
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 54.92743682861328,
+    "observed_objective": 116.60816955566406,
+    "candidate_predictions": [
+      67.12115478515625,
+      72.19093322753906,
+      79.3819580078125,
+      75.50682067871094,
+      54.92743682861328
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 90.7802963256836,
+    "observed_objective": 127.21377563476562,
+    "candidate_predictions": [
+      90.7802963256836,
+      96.72817993164062,
+      90.5336685180664,
+      92.80443572998047,
+      95.46932220458984
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 114.04732513427734,
+    "observed_objective": 117.471923828125,
+    "candidate_predictions": [
+      120.9501953125,
+      111.49933624267578,
+      116.80740356445312,
+      119.8104019165039,
+      114.04732513427734
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 0,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 36.01805114746094,
+    "observed_objective": 10.2318754196167,
+    "candidate_predictions": [
+      36.01805114746094,
+      48.46379852294922,
+      54.92341995239258,
+      42.687286376953125,
+      55.866859436035156,
+      62.42148208618164,
+      53.56612777709961
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 2,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 65.61489868164062,
+    "observed_objective": 9.801825523376465,
+    "candidate_predictions": [
+      47.955101013183594,
+      58.00250244140625,
+      65.61489868164062,
+      64.39400482177734,
+      68.65589904785156,
+      54.129783630371094,
+      61.38936233520508
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 1,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 52.968360900878906,
+    "observed_objective": 15.847146987915039,
+    "candidate_predictions": [
+      41.3432731628418,
+      52.968360900878906,
+      59.814579010009766,
+      47.83108901977539,
+      59.96890640258789,
+      65.32345581054688,
+      57.08324432373047
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 64.84766387939453,
+    "observed_objective": 76.24320220947266,
+    "candidate_predictions": [
+      74.54154968261719,
+      64.1560287475586,
+      69.29158782958984,
+      59.9151725769043,
+      64.84766387939453
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 38.589012145996094,
+    "observed_objective": 32.88742446899414,
+    "candidate_predictions": [
+      26.87173843383789,
+      38.589012145996094,
+      48.60824966430664,
+      30.822532653808594,
+      45.58223342895508
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 41.78757095336914,
+    "observed_objective": 26.396699905395508,
+    "candidate_predictions": [
+      24.467510223388672,
+      26.281705856323242,
+      35.7495231628418,
+      44.3035888671875,
+      41.78757095336914
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 55.17967224121094,
+    "observed_objective": 23.272476196289062,
+    "candidate_predictions": [
+      52.42123031616211,
+      55.17967224121094,
+      62.20210266113281,
+      57.66755294799805,
+      52.45540237426758
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 38.059326171875,
+    "observed_objective": 50.726722717285156,
+    "candidate_predictions": [
+      10.980326652526855,
+      38.059326171875,
+      24.803394317626953,
+      11.312745094299316,
+      30.585824966430664
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 65.31261444091797,
+    "observed_objective": 24.298234939575195,
+    "candidate_predictions": [
+      70.81024169921875,
+      74.78612518310547,
+      80.47974395751953,
+      77.43167114257812,
+      65.31261444091797
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 79.30931091308594,
+    "observed_objective": 35.3565559387207,
+    "candidate_predictions": [
+      72.47955322265625,
+      79.30931091308594,
+      85.50520324707031,
+      81.961669921875,
+      63.661521911621094
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 67.16595458984375,
+    "observed_objective": 39.494239807128906,
+    "candidate_predictions": [
+      67.16595458984375,
+      72.6199951171875,
+      78.09661102294922,
+      66.60852813720703,
+      32.71485137939453
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 78.54519653320312,
+    "observed_objective": 45.97241973876953,
+    "candidate_predictions": [
+      78.54519653320312,
+      78.45185089111328,
+      83.68339538574219,
+      75.83856201171875,
+      57.02622604370117
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 90.03158569335938,
+    "observed_objective": 55.07224655151367,
+    "candidate_predictions": [
+      82.71552276611328,
+      81.4180908203125,
+      90.03158569335938,
+      85.02091979980469,
+      73.27032470703125
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 105.61665344238281,
+    "observed_objective": 53.40629577636719,
+    "candidate_predictions": [
+      140.6324920654297,
+      114.85426330566406,
+      110.56076049804688,
+      105.61665344238281,
+      123.88288879394531
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 43.513587951660156,
+    "observed_objective": 15.159560203552246,
+    "candidate_predictions": [
+      33.26875686645508,
+      43.513587951660156,
+      49.35125732421875,
+      46.61713409423828,
+      34.145469665527344
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 73.67539978027344,
+    "observed_objective": 72.14093017578125,
+    "candidate_predictions": [
+      65.61473846435547,
+      67.77780151367188,
+      72.7957763671875,
+      76.61735534667969,
+      73.67539978027344
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 49.4581298828125,
+    "observed_objective": 16.664030075073242,
+    "candidate_predictions": [
+      49.4581298828125,
+      55.73788833618164,
+      62.90935134887695,
+      56.02607727050781,
+      44.438331604003906
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 60.206146240234375,
+    "observed_objective": 92.4703140258789,
+    "candidate_predictions": [
+      47.73741912841797,
+      52.87074279785156,
+      60.206146240234375,
+      54.94443893432617,
+      47.50737380981445
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 81.32080078125,
+    "observed_objective": 27.93062973022461,
+    "candidate_predictions": [
+      72.56021118164062,
+      75.50750732421875,
+      81.32080078125,
+      63.18552017211914,
+      80.52857208251953
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 62.75777053833008,
+    "observed_objective": 26.257596969604492,
+    "candidate_predictions": [
+      53.01782989501953,
+      60.00895690917969,
+      67.63993835449219,
+      39.66910934448242,
+      62.75777053833008
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 25.909549713134766,
+    "observed_objective": 39.585933685302734,
+    "candidate_predictions": [
+      25.909549713134766,
+      27.284530639648438,
+      36.54722595214844,
+      42.86909866333008,
+      42.831031799316406
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 60.86898422241211,
+    "observed_objective": 29.80558967590332,
+    "candidate_predictions": [
+      54.95291519165039,
+      60.86898422241211,
+      69.20974731445312,
+      62.27534484863281,
+      40.36466979980469
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 62.35188674926758,
+    "observed_objective": 28.02299690246582,
+    "candidate_predictions": [
+      62.35188674926758,
+      68.1973876953125,
+      78.28176879882812,
+      68.60762786865234,
+      42.761688232421875
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 79.7260971069336,
+    "observed_objective": 41.352691650390625,
+    "candidate_predictions": [
+      65.02803802490234,
+      68.57738494873047,
+      79.7260971069336,
+      68.374267578125,
+      49.84095764160156
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 96.68839263916016,
+    "observed_objective": 39.833534240722656,
+    "candidate_predictions": [
+      100.09223175048828,
+      96.68839263916016,
+      100.05427551269531,
+      101.96200561523438,
+      110.71156311035156
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 120.0455322265625,
+    "observed_objective": 102.35225677490234,
+    "candidate_predictions": [
+      120.0455322265625,
+      112.73458862304688,
+      106.98674011230469,
+      134.0793914794922,
+      119.65807342529297
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 93.36625671386719,
+    "observed_objective": 102.4216537475586,
+    "candidate_predictions": [
+      93.36625671386719,
+      83.07719421386719,
+      86.70860290527344,
+      101.34347534179688,
+      87.35157012939453
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 118.47235870361328,
+    "observed_objective": 103.80162048339844,
+    "candidate_predictions": [
+      122.20449829101562,
+      115.8980941772461,
+      119.34026336669922,
+      120.49764251708984,
+      118.47235870361328
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 68.36551666259766,
+    "observed_objective": 19.14664077758789,
+    "candidate_predictions": [
+      68.24866485595703,
+      77.70638275146484,
+      72.85731506347656,
+      74.7032241821289,
+      68.36551666259766
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 74.32648468017578,
+    "observed_objective": 85.23207092285156,
+    "candidate_predictions": [
+      60.94343566894531,
+      65.13414001464844,
+      74.32648468017578,
+      71.4056396484375,
+      68.9465560913086
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 26.85908317565918,
+    "observed_objective": 32.7175407409668,
+    "candidate_predictions": [
+      17.877500534057617,
+      35.23454284667969,
+      26.85908317565918,
+      19.469223022460938,
+      31.870752334594727
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 64.53616333007812,
+    "observed_objective": 22.94343376159668,
+    "candidate_predictions": [
+      60.12843322753906,
+      59.50142288208008,
+      64.53616333007812,
+      72.52217102050781,
+      66.26687622070312
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 43.89943313598633,
+    "observed_objective": 15.150540351867676,
+    "candidate_predictions": [
+      50.45508575439453,
+      59.69086456298828,
+      54.70589828491211,
+      43.89943313598633,
+      44.746299743652344
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 13.901570320129395,
+    "observed_objective": 14.362569808959961,
+    "candidate_predictions": [
+      -0.09630993008613586,
+      13.901570320129395,
+      31.153911590576172,
+      15.622920036315918,
+      -16.256546020507812
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 51.87690734863281,
+    "observed_objective": 13.576685905456543,
+    "candidate_predictions": [
+      55.39998245239258,
+      58.72266387939453,
+      65.085205078125,
+      60.75925064086914,
+      51.87690734863281
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 90.23020935058594,
+    "observed_objective": 76.21669006347656,
+    "candidate_predictions": [
+      77.7677001953125,
+      90.23020935058594,
+      79.91138458251953,
+      84.17365264892578,
+      87.8810806274414
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 49.70734786987305,
+    "observed_objective": 31.647884368896484,
+    "candidate_predictions": [
+      30.07712745666504,
+      39.0731086730957,
+      49.70734786987305,
+      16.98070526123047,
+      42.62226104736328
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 83.108642578125,
+    "observed_objective": 79.34967803955078,
+    "candidate_predictions": [
+      82.25540924072266,
+      80.98180389404297,
+      88.1598129272461,
+      83.108642578125,
+      77.39518737792969
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 72.7868423461914,
+    "observed_objective": 34.68767166137695,
+    "candidate_predictions": [
+      76.59270477294922,
+      72.7868423461914,
+      79.28871154785156,
+      78.79598999023438,
+      77.48052215576172
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 53.91688919067383,
+    "observed_objective": 38.63262176513672,
+    "candidate_predictions": [
+      49.62915802001953,
+      53.91688919067383,
+      62.64841079711914,
+      59.25741958618164,
+      62.168174743652344
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 66.74093627929688,
+    "observed_objective": 96.44987487792969,
+    "candidate_predictions": [
+      66.74093627929688,
+      60.93732833862305,
+      67.26737976074219,
+      53.95075225830078,
+      59.61431884765625
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 45.705806732177734,
+    "observed_objective": 48.29353332519531,
+    "candidate_predictions": [
+      46.91078186035156,
+      45.705806732177734,
+      69.01163482666016,
+      52.575828552246094,
+      59.878231048583984
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 35.3123664855957,
+    "observed_objective": 3.096897840499878,
+    "candidate_predictions": [
+      44.97333908081055,
+      52.83525466918945,
+      50.69267272949219,
+      35.3123664855957,
+      32.09607696533203
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 32.099578857421875,
+    "observed_objective": 70.4639663696289,
+    "candidate_predictions": [
+      45.73171615600586,
+      54.7567024230957,
+      50.62448501586914,
+      31.672483444213867,
+      32.099578857421875
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 0,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 36.06079864501953,
+    "observed_objective": 21.077655792236328,
+    "candidate_predictions": [
+      36.06079864501953,
+      48.510887145996094,
+      55.00029754638672,
+      42.735660552978516,
+      55.92598342895508,
+      62.44220733642578,
+      53.58955764770508
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 47.26217269897461,
+    "observed_objective": 14.631328582763672,
+    "candidate_predictions": [
+      29.34666633605957,
+      41.44348907470703,
+      50.68147659301758,
+      47.26217269897461,
+      31.80611801147461
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 65.3591537475586,
+    "observed_objective": 71.04823303222656,
+    "candidate_predictions": [
+      56.48223114013672,
+      58.74452590942383,
+      70.70307922363281,
+      64.85313415527344,
+      65.3591537475586
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 59.524898529052734,
+    "observed_objective": 68.14550018310547,
+    "candidate_predictions": [
+      49.44930648803711,
+      54.04631423950195,
+      70.42915344238281,
+      48.920494079589844,
+      59.524898529052734
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 26.18037986755371,
+    "observed_objective": 22.590869903564453,
+    "candidate_predictions": [
+      26.18037986755371,
+      38.01289367675781,
+      56.142662048339844,
+      41.33964920043945,
+      17.18446922302246
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 55.604408264160156,
+    "observed_objective": 109.57880401611328,
+    "candidate_predictions": [
+      36.49712371826172,
+      55.604408264160156,
+      44.851131439208984,
+      48.1997184753418,
+      55.90269088745117
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 49.409339904785156,
+    "observed_objective": 44.2916374206543,
+    "candidate_predictions": [
+      31.268491744995117,
+      37.77573776245117,
+      41.900108337402344,
+      49.409339904785156,
+      51.930076599121094
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 56.401710510253906,
+    "observed_objective": 85.47003173828125,
+    "candidate_predictions": [
+      47.15077209472656,
+      12.760078430175781,
+      58.23537826538086,
+      56.401710510253906,
+      66.1241455078125
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 100.73655700683594,
+    "observed_objective": 98.82427978515625,
+    "candidate_predictions": [
+      101.8916015625,
+      100.73655700683594,
+      106.91860961914062,
+      118.12890625,
+      108.04401397705078
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 2,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 50.01339340209961,
+    "observed_objective": 34.455440521240234,
+    "candidate_predictions": [
+      44.09514236450195,
+      103.43038177490234,
+      50.01339340209961,
+      103.6383056640625,
+      52.85417938232422,
+      57.85036849975586,
+      61.39441680908203
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 92.36544799804688,
+    "observed_objective": 24.383127212524414,
+    "candidate_predictions": [
+      86.95425415039062,
+      85.99645233154297,
+      90.05663299560547,
+      92.36544799804688,
+      90.74034118652344
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 46.909080505371094,
+    "observed_objective": 38.63936996459961,
+    "candidate_predictions": [
+      24.473899841308594,
+      33.22406005859375,
+      32.23875427246094,
+      42.194091796875,
+      46.909080505371094
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 39.28031921386719,
+    "observed_objective": 17.69428062438965,
+    "candidate_predictions": [
+      47.988826751708984,
+      53.44981384277344,
+      48.54896545410156,
+      39.28031921386719,
+      42.9248046875
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 40.79770278930664,
+    "observed_objective": 25.838674545288086,
+    "candidate_predictions": [
+      30.622344970703125,
+      40.79770278930664,
+      46.66092300415039,
+      43.808250427246094,
+      31.188743591308594
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 39.63607406616211,
+    "observed_objective": 20.420482635498047,
+    "candidate_predictions": [
+      28.374141693115234,
+      39.63607406616211,
+      46.988590240478516,
+      42.308677673339844,
+      27.65369415283203
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 20.21569061279297,
+    "observed_objective": 24.911399841308594,
+    "candidate_predictions": [
+      21.65580940246582,
+      41.37263488769531,
+      33.26176452636719,
+      20.21569061279297,
+      37.22861862182617
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 35.855926513671875,
+    "observed_objective": 29.25679588317871,
+    "candidate_predictions": [
+      21.219762802124023,
+      40.37986755371094,
+      32.38529968261719,
+      19.497957229614258,
+      35.855926513671875
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 58.8693962097168,
+    "observed_objective": 30.328697204589844,
+    "candidate_predictions": [
+      44.241695404052734,
+      52.051597595214844,
+      58.68302536010742,
+      63.674903869628906,
+      58.8693962097168
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 7,
+    "candidate_count": 8,
+    "picked": 0,
+    "predicted_objective": 110.9747543334961,
+    "observed_objective": 88.53254699707031,
+    "candidate_predictions": [
+      63.69038391113281,
+      71.7774658203125,
+      76.454833984375,
+      103.29331970214844,
+      63.825286865234375,
+      69.27891540527344,
+      76.04963684082031,
+      110.9747543334961
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 86.70207977294922,
+    "observed_objective": 100.99595642089844,
+    "candidate_predictions": [
+      81.38169860839844,
+      83.9188003540039,
+      86.36444854736328,
+      82.35850524902344,
+      86.70207977294922
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 71.52216339111328,
+    "observed_objective": 47.04905700683594,
+    "candidate_predictions": [
+      66.9690170288086,
+      69.986328125,
+      76.70956420898438,
+      71.52216339111328,
+      62.0160026550293
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 55.394309997558594,
+    "observed_objective": 49.239707946777344,
+    "candidate_predictions": [
+      55.394309997558594,
+      56.49589920043945,
+      66.37030029296875,
+      51.89332962036133,
+      41.14237976074219
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 89.885498046875,
+    "observed_objective": 62.774295806884766,
+    "candidate_predictions": [
+      92.24706268310547,
+      89.885498046875,
+      96.57291412353516,
+      96.1863784790039,
+      101.73768615722656
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 96.82435607910156,
+    "observed_objective": 117.51505279541016,
+    "candidate_predictions": [
+      89.96092224121094,
+      88.33776092529297,
+      95.10660552978516,
+      101.21597290039062,
+      96.82435607910156
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 87.19341278076172,
+    "observed_objective": 135.3668212890625,
+    "candidate_predictions": [
+      95.79505157470703,
+      89.20185089111328,
+      87.19341278076172,
+      93.18958282470703,
+      92.19217681884766
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 34.75502014160156,
+    "observed_objective": 69.06995391845703,
+    "candidate_predictions": [
+      28.775697708129883,
+      34.75502014160156,
+      53.15843963623047,
+      42.519222259521484,
+      26.43584632873535
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 68.05624389648438,
+    "observed_objective": 76.72096252441406,
+    "candidate_predictions": [
+      63.695640563964844,
+      65.4938735961914,
+      69.847412109375,
+      68.05624389648438,
+      68.92001342773438
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 52.145870208740234,
+    "observed_objective": 40.0762939453125,
+    "candidate_predictions": [
+      46.20694351196289,
+      52.145870208740234,
+      46.29484939575195,
+      43.39702224731445,
+      44.830989837646484
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 60.83554458618164,
+    "observed_objective": 32.56473922729492,
+    "candidate_predictions": [
+      60.83554458618164,
+      67.1042709350586,
+      74.9387435913086,
+      55.74879455566406,
+      68.9855728149414
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 100.03367614746094,
+    "observed_objective": 38.883079528808594,
+    "candidate_predictions": [
+      94.99514770507812,
+      95.85829162597656,
+      100.03367614746094,
+      96.97300720214844,
+      99.54877471923828
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 67.89674377441406,
+    "observed_objective": 112.44957733154297,
+    "candidate_predictions": [
+      61.73239517211914,
+      67.89674377441406,
+      61.595787048339844,
+      63.33772659301758,
+      61.42994689941406
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 53.6611213684082,
+    "observed_objective": 56.745384216308594,
+    "candidate_predictions": [
+      38.89497375488281,
+      48.23874282836914,
+      37.91716003417969,
+      53.6611213684082,
+      51.90049362182617
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 74.75244140625,
+    "observed_objective": 119.74449920654297,
+    "candidate_predictions": [
+      80.51748657226562,
+      79.88513946533203,
+      85.39192199707031,
+      74.75244140625,
+      80.70835876464844
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 94.0302505493164,
+    "observed_objective": 127.22457122802734,
+    "candidate_predictions": [
+      85.64513397216797,
+      87.25293731689453,
+      94.0302505493164,
+      89.59649658203125,
+      83.06298828125
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 67.18378448486328,
+    "observed_objective": 67.76449584960938,
+    "candidate_predictions": [
+      67.18378448486328,
+      55.15773391723633,
+      70.36548614501953,
+      77.30978393554688,
+      70.54425048828125
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 112.89088439941406,
+    "observed_objective": 78.92076873779297,
+    "candidate_predictions": [
+      111.58167266845703,
+      108.5087890625,
+      112.89088439941406,
+      111.97969818115234,
+      116.86019897460938
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 54.026859283447266,
+    "observed_objective": 75.15705871582031,
+    "candidate_predictions": [
+      54.026859283447266,
+      61.60251998901367,
+      75.31570434570312,
+      25.06853675842285,
+      59.728580474853516
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 108.81482696533203,
+    "observed_objective": 79.63529968261719,
+    "candidate_predictions": [
+      109.6836929321289,
+      102.65945434570312,
+      108.81482696533203,
+      107.18058013916016,
+      115.87681579589844
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 76.561767578125,
+    "observed_objective": 139.3169403076172,
+    "candidate_predictions": [
+      76.561767578125,
+      74.97149658203125,
+      79.87903594970703,
+      70.2367172241211,
+      80.517578125
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 99.62423706054688,
+    "observed_objective": 92.69908142089844,
+    "candidate_predictions": [
+      105.17328643798828,
+      102.70887756347656,
+      92.78675842285156,
+      99.62423706054688,
+      94.97178649902344
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 39.01216125488281,
+    "observed_objective": 10.580759048461914,
+    "candidate_predictions": [
+      51.41236114501953,
+      58.80451202392578,
+      56.08422088623047,
+      40.79737854003906,
+      39.01216125488281
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 27.742013931274414,
+    "observed_objective": 13.553816795349121,
+    "candidate_predictions": [
+      27.742013931274414,
+      38.73439025878906,
+      44.356868743896484,
+      42.28802490234375,
+      28.638774871826172
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 1,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 52.883487701416016,
+    "observed_objective": 26.74036979675293,
+    "candidate_predictions": [
+      41.255218505859375,
+      52.883487701416016,
+      59.65665054321289,
+      47.7388916015625,
+      59.86495590209961,
+      65.29507446289062,
+      57.04662322998047
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 54.444766998291016,
+    "observed_objective": 32.290321350097656,
+    "candidate_predictions": [
+      47.541419982910156,
+      54.444766998291016,
+      50.62598419189453,
+      36.7022590637207,
+      35.21116638183594
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 70.41033172607422,
+    "observed_objective": 92.41056060791016,
+    "candidate_predictions": [
+      68.35533142089844,
+      70.41033172607422,
+      76.55782318115234,
+      76.55919647216797,
+      78.50872039794922
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 60.68656539916992,
+    "observed_objective": 24.72256088256836,
+    "candidate_predictions": [
+      51.83016586303711,
+      56.533504486083984,
+      61.64334487915039,
+      53.492088317871094,
+      60.68656539916992
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 67.44925689697266,
+    "observed_objective": 29.641904830932617,
+    "candidate_predictions": [
+      67.04293823242188,
+      67.97862243652344,
+      73.32638549804688,
+      58.53459930419922,
+      67.44925689697266
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 55.02515411376953,
+    "observed_objective": 53.18788146972656,
+    "candidate_predictions": [
+      35.20334243774414,
+      39.956275939941406,
+      47.578041076660156,
+      55.02515411376953,
+      49.58136749267578
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 82.2075424194336,
+    "observed_objective": 47.00236892700195,
+    "candidate_predictions": [
+      80.5682373046875,
+      82.2075424194336,
+      86.16980743408203,
+      87.22737121582031,
+      85.50286865234375
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 79.19500732421875,
+    "observed_objective": 48.3206901550293,
+    "candidate_predictions": [
+      79.19500732421875,
+      79.09242248535156,
+      85.47350311279297,
+      79.0176010131836,
+      81.6714859008789
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 73.387939453125,
+    "observed_objective": 53.44451904296875,
+    "candidate_predictions": [
+      72.13626861572266,
+      73.387939453125,
+      79.82368469238281,
+      71.88052368164062,
+      76.24932098388672
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 71.30231475830078,
+    "observed_objective": 56.898170471191406,
+    "candidate_predictions": [
+      71.1413803100586,
+      71.30231475830078,
+      78.88915252685547,
+      71.67227935791016,
+      74.72186279296875
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 109.19789123535156,
+    "observed_objective": 122.9191665649414,
+    "candidate_predictions": [
+      109.6043701171875,
+      104.5589828491211,
+      108.62818908691406,
+      109.40718841552734,
+      109.19789123535156
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 107.5749282836914,
+    "observed_objective": 73.86793518066406,
+    "candidate_predictions": [
+      112.14303588867188,
+      107.5749282836914,
+      115.24848937988281,
+      114.33644104003906,
+      112.39159393310547
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 45.851688385009766,
+    "observed_objective": 19.69232177734375,
+    "candidate_predictions": [
+      34.198551177978516,
+      45.851688385009766,
+      54.8999137878418,
+      49.94300079345703,
+      35.19508743286133
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 38.28209686279297,
+    "observed_objective": 13.609575271606445,
+    "candidate_predictions": [
+      47.747676849365234,
+      54.96504211425781,
+      48.42585372924805,
+      38.28209686279297,
+      40.76055145263672
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 66.22113800048828,
+    "observed_objective": 73.96847534179688,
+    "candidate_predictions": [
+      61.628318786621094,
+      68.28255462646484,
+      75.12378692626953,
+      72.97005462646484,
+      66.22113800048828
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 67.65575408935547,
+    "observed_objective": 38.40637969970703,
+    "candidate_predictions": [
+      67.65575408935547,
+      77.551513671875,
+      74.62383270263672,
+      71.82523345947266,
+      79.0002670288086
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 49.64107131958008,
+    "observed_objective": 92.9429931640625,
+    "candidate_predictions": [
+      54.724830627441406,
+      60.96461868286133,
+      69.66289520263672,
+      61.30253219604492,
+      49.64107131958008
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 66.12677001953125,
+    "observed_objective": 35.65830612182617,
+    "candidate_predictions": [
+      66.58865356445312,
+      71.42201232910156,
+      78.34806823730469,
+      66.12677001953125,
+      73.79698944091797
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 51.14752197265625,
+    "observed_objective": 50.09604263305664,
+    "candidate_predictions": [
+      38.809120178222656,
+      48.63568115234375,
+      59.100013732910156,
+      36.47139358520508,
+      51.14752197265625
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 77.33233642578125,
+    "observed_objective": 55.86134719848633,
+    "candidate_predictions": [
+      73.48067474365234,
+      74.59640502929688,
+      80.7755355834961,
+      77.33233642578125,
+      73.41909790039062
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 59.802490234375,
+    "observed_objective": 66.48782348632812,
+    "candidate_predictions": [
+      43.44017028808594,
+      41.60109329223633,
+      55.233280181884766,
+      63.71036911010742,
+      59.802490234375
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 83.37869262695312,
+    "observed_objective": 128.91883850097656,
+    "candidate_predictions": [
+      83.37869262695312,
+      87.49453735351562,
+      93.40156555175781,
+      77.44610595703125,
+      90.4345474243164
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 56.785987854003906,
+    "observed_objective": 68.73946380615234,
+    "candidate_predictions": [
+      56.785987854003906,
+      55.71479034423828,
+      58.5625,
+      65.40744018554688,
+      61.974830627441406
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 88.31515502929688,
+    "observed_objective": 138.52394104003906,
+    "candidate_predictions": [
+      77.60601806640625,
+      82.63216400146484,
+      88.31515502929688,
+      84.47427368164062,
+      89.42321014404297
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 60.45797348022461,
+    "observed_objective": 72.48855590820312,
+    "candidate_predictions": [
+      47.40310287475586,
+      52.47774887084961,
+      52.70907211303711,
+      64.54263305664062,
+      60.45797348022461
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 116.59158325195312,
+    "observed_objective": 137.00265502929688,
+    "candidate_predictions": [
+      114.49970245361328,
+      109.96378326416016,
+      111.09207916259766,
+      114.7884521484375,
+      116.59158325195312
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 2,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 65.484130859375,
+    "observed_objective": 10.617815971374512,
+    "candidate_predictions": [
+      47.891510009765625,
+      57.96342468261719,
+      65.484130859375,
+      64.34575653076172,
+      68.65867614746094,
+      54.07391357421875,
+      61.38429641723633
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 0,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 35.98878479003906,
+    "observed_objective": 13.186678886413574,
+    "candidate_predictions": [
+      35.98878479003906,
+      48.431522369384766,
+      54.87104034423828,
+      42.65410614013672,
+      55.826385498046875,
+      62.40712356567383,
+      53.549964904785156
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 65.94868469238281,
+    "observed_objective": 71.87105560302734,
+    "candidate_predictions": [
+      71.91234588623047,
+      79.96696472167969,
+      75.05387115478516,
+      66.46978759765625,
+      65.94868469238281
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 1,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 52.933162689208984,
+    "observed_objective": 22.4250431060791,
+    "candidate_predictions": [
+      41.30665588378906,
+      52.933162689208984,
+      59.74859619140625,
+      47.79279708862305,
+      59.92572784423828,
+      65.31184387207031,
+      57.06818771362305
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 37.619239807128906,
+    "observed_objective": 78.62271881103516,
+    "candidate_predictions": [
+      36.18601989746094,
+      47.52695083618164,
+      55.3666877746582,
+      51.194984436035156,
+      37.619239807128906
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 51.7230110168457,
+    "observed_objective": 26.986263275146484,
+    "candidate_predictions": [
+      42.78706741333008,
+      51.7230110168457,
+      58.647804260253906,
+      33.89704132080078,
+      50.86610412597656
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 41.45920181274414,
+    "observed_objective": 35.40687942504883,
+    "candidate_predictions": [
+      29.89867401123047,
+      41.45920181274414,
+      50.83414840698242,
+      33.33230209350586,
+      47.314117431640625
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 49.15831756591797,
+    "observed_objective": 33.86928176879883,
+    "candidate_predictions": [
+      37.53022384643555,
+      49.15831756591797,
+      56.90907669067383,
+      35.436279296875,
+      52.14817428588867
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 66.89030456542969,
+    "observed_objective": 99.54060363769531,
+    "candidate_predictions": [
+      65.72357177734375,
+      65.9873275756836,
+      73.7108383178711,
+      67.25457000732422,
+      66.89030456542969
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 71.20490264892578,
+    "observed_objective": 46.002925872802734,
+    "candidate_predictions": [
+      66.64559173583984,
+      71.20490264892578,
+      76.41267395019531,
+      59.950618743896484,
+      72.32868194580078
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 54.964847564697266,
+    "observed_objective": 59.08588409423828,
+    "candidate_predictions": [
+      54.964847564697266,
+      65.40670013427734,
+      60.58043670654297,
+      59.56277084350586,
+      65.5543441772461
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 75.30059814453125,
+    "observed_objective": 122.96685028076172,
+    "candidate_predictions": [
+      75.30059814453125,
+      74.3639144897461,
+      81.63929748535156,
+      75.96772003173828,
+      77.3981704711914
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 125.21444702148438,
+    "observed_objective": 126.03087615966797,
+    "candidate_predictions": [
+      116.03272247314453,
+      106.41590118408203,
+      106.09851837158203,
+      125.21444702148438,
+      113.17926788330078
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 71.75180053710938,
+    "observed_objective": 77.02010345458984,
+    "candidate_predictions": [
+      81.2045669555664,
+      74.83546447753906,
+      71.75180053710938,
+      78.59422302246094,
+      78.50281524658203
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 42.78387451171875,
+    "observed_objective": 11.735815048217773,
+    "candidate_predictions": [
+      40.00892639160156,
+      42.78387451171875,
+      51.65557861328125,
+      59.839481353759766,
+      56.7283821105957
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 67.54167938232422,
+    "observed_objective": 74.77472686767578,
+    "candidate_predictions": [
+      61.47261428833008,
+      63.984371185302734,
+      68.44999694824219,
+      65.33572387695312,
+      67.54167938232422
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 49.7232666015625,
+    "observed_objective": 30.48261260986328,
+    "candidate_predictions": [
+      49.7232666015625,
+      57.592384338378906,
+      66.40107727050781,
+      58.469520568847656,
+      44.3038330078125
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 51.4894905090332,
+    "observed_objective": 47.666996002197266,
+    "candidate_predictions": [
+      39.35609436035156,
+      31.480836868286133,
+      51.4894905090332,
+      58.98701095581055,
+      53.94688415527344
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 78.10292053222656,
+    "observed_objective": 108.1473617553711,
+    "candidate_predictions": [
+      78.10292053222656,
+      80.27965545654297,
+      75.60067749023438,
+      81.72189331054688,
+      74.76083374023438
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 106.0553207397461,
+    "observed_objective": 99.79277038574219,
+    "candidate_predictions": [
+      98.6861801147461,
+      101.58294677734375,
+      106.0553207397461,
+      102.93742370605469,
+      100.04329681396484
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 79.20065307617188,
+    "observed_objective": 105.17866516113281,
+    "candidate_predictions": [
+      68.36029052734375,
+      74.14443969726562,
+      80.19041442871094,
+      70.2756118774414,
+      79.20065307617188
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 74.37671661376953,
+    "observed_objective": 51.7105598449707,
+    "candidate_predictions": [
+      74.37671661376953,
+      79.25349426269531,
+      85.54734802246094,
+      68.73636627197266,
+      82.66863250732422
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 52.59675216674805,
+    "observed_objective": 59.9749870300293,
+    "candidate_predictions": [
+      43.910377502441406,
+      52.59675216674805,
+      60.003238677978516,
+      42.49471664428711,
+      55.98670959472656
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 102.23957061767578,
+    "observed_objective": 116.72400665283203,
+    "candidate_predictions": [
+      99.5699462890625,
+      102.23957061767578,
+      103.23170471191406,
+      108.63770294189453,
+      103.06558227539062
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 90.75526428222656,
+    "observed_objective": 68.66930389404297,
+    "candidate_predictions": [
+      84.87728118896484,
+      84.89179992675781,
+      90.75526428222656,
+      87.28018951416016,
+      81.87812042236328
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 112.54781341552734,
+    "observed_objective": 130.336181640625,
+    "candidate_predictions": [
+      112.54781341552734,
+      108.71931457519531,
+      110.47350311279297,
+      126.99913787841797,
+      119.47808074951172
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 121.34270477294922,
+    "observed_objective": 134.68252563476562,
+    "candidate_predictions": [
+      121.42389678955078,
+      113.26831817626953,
+      132.4951629638672,
+      112.2421875,
+      121.34270477294922
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 2,
+    "candidate_count": 8,
+    "picked": 3,
+    "predicted_objective": 87.69021606445312,
+    "observed_objective": 84.95523834228516,
+    "candidate_predictions": [
+      122.24417877197266,
+      84.64506530761719,
+      87.69021606445312,
+      74.5405502319336,
+      93.80326080322266,
+      136.4281768798828,
+      91.86483764648438,
+      97.85893249511719
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 75.53935241699219,
+    "observed_objective": 22.63200569152832,
+    "candidate_predictions": [
+      74.48087310791016,
+      79.89336395263672,
+      77.56192016601562,
+      80.09307861328125,
+      75.53935241699219
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 77.53630828857422,
+    "observed_objective": 88.17716217041016,
+    "candidate_predictions": [
+      65.4867935180664,
+      69.25790405273438,
+      77.53630828857422,
+      75.04600524902344,
+      72.96932220458984
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 37.468650817871094,
+    "observed_objective": 44.40799331665039,
+    "candidate_predictions": [
+      29.355976104736328,
+      45.70123291015625,
+      37.468650817871094,
+      28.930633544921875,
+      41.251190185546875
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 78.86936950683594,
+    "observed_objective": 107.33008575439453,
+    "candidate_predictions": [
+      71.0156478881836,
+      74.94092559814453,
+      78.86936950683594,
+      80.19248962402344,
+      81.3395767211914
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 2,
+    "candidate_count": 8,
+    "picked": 0,
+    "predicted_objective": 46.82691192626953,
+    "observed_objective": 46.67948913574219,
+    "candidate_predictions": [
+      21.96440315246582,
+      31.421649932861328,
+      46.82691192626953,
+      55.237937927246094,
+      48.13936996459961,
+      96.54183959960938,
+      49.22682571411133,
+      93.98883056640625
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 55.462188720703125,
+    "observed_objective": 56.181583404541016,
+    "candidate_predictions": [
+      47.80741500854492,
+      55.462188720703125,
+      47.305763244628906,
+      61.58059310913086,
+      58.814453125
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 106.44471740722656,
+    "observed_objective": 55.55400466918945,
+    "candidate_predictions": [
+      103.22259521484375,
+      106.44471740722656,
+      103.6661376953125,
+      105.77295684814453,
+      103.45518493652344
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 5,
+    "candidate_count": 8,
+    "picked": 0,
+    "predicted_objective": 62.0229606628418,
+    "observed_objective": 69.24153137207031,
+    "candidate_predictions": [
+      42.78150939941406,
+      105.9162826538086,
+      58.04633331298828,
+      43.99410629272461,
+      53.028751373291016,
+      62.0229606628418,
+      58.347076416015625,
+      107.44422912597656
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 72.51285552978516,
+    "observed_objective": 60.586822509765625,
+    "candidate_predictions": [
+      68.69586944580078,
+      72.51285552978516,
+      70.64412689208984,
+      76.9482192993164,
+      74.92042541503906
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 65.90145111083984,
+    "observed_objective": 76.15518188476562,
+    "candidate_predictions": [
+      49.43415069580078,
+      56.32346725463867,
+      65.90145111083984,
+      48.06153106689453,
+      59.02100372314453
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 106.17879486083984,
+    "observed_objective": 150.2880096435547,
+    "candidate_predictions": [
+      107.02586364746094,
+      108.71878814697266,
+      106.54237365722656,
+      106.17879486083984,
+      107.80046081542969
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 2,
+    "predicted_objective": 85.82833862304688,
+    "observed_objective": 81.92528533935547,
+    "candidate_predictions": [
+      89.27972412109375,
+      85.82833862304688,
+      82.27690887451172,
+      87.6539306640625,
+      86.38993835449219
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 82.0588607788086,
+    "observed_objective": 91.31411743164062,
+    "candidate_predictions": [
+      86.97467803955078,
+      82.0588607788086,
+      93.76789093017578,
+      85.82467651367188,
+      84.39823150634766
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 60.407005310058594,
+    "observed_objective": 91.73208618164062,
+    "candidate_predictions": [
+      60.407005310058594,
+      70.88127136230469,
+      74.4032974243164,
+      80.81503295898438,
+      88.42670440673828
+    ]
+  },
+  {
+    "task_id": "gsm8k-1157",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 35.188446044921875,
+    "observed_objective": 3.099191904067993,
+    "candidate_predictions": [
+      44.864933013916016,
+      52.6801643371582,
+      50.55807113647461,
+      35.188446044921875,
+      31.98954200744629
+    ]
+  },
+  {
+    "task_id": "gsm8k-614",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 32.03120422363281,
+    "observed_objective": 70.91777801513672,
+    "candidate_predictions": [
+      45.65039825439453,
+      54.612247467041016,
+      50.53581619262695,
+      31.63849639892578,
+      32.03120422363281
+    ]
+  },
+  {
+    "task_id": "gsm8k-653",
+    "chosen": 0,
+    "candidate_count": 7,
+    "picked": 0,
+    "predicted_objective": 36.01649856567383,
+    "observed_objective": 22.31313705444336,
+    "candidate_predictions": [
+      36.01649856567383,
+      48.46208572387695,
+      54.92061996459961,
+      42.68552017211914,
+      55.864707946777344,
+      62.42071533203125,
+      53.56528091430664
+    ]
+  },
+  {
+    "task_id": "gsm8k-244",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 79.1361312866211,
+    "observed_objective": 83.82736206054688,
+    "candidate_predictions": [
+      77.4050521850586,
+      76.97539520263672,
+      82.6368637084961,
+      78.80863189697266,
+      79.1361312866211
+    ]
+  },
+  {
+    "task_id": "gsm8k-849",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 54.76395034790039,
+    "observed_objective": 34.567527770996094,
+    "candidate_predictions": [
+      40.31412124633789,
+      34.76125717163086,
+      47.99184799194336,
+      54.76395034790039,
+      47.93012237548828
+    ]
+  },
+  {
+    "task_id": "gsm8k-1060",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 80.53458404541016,
+    "observed_objective": 103.80465698242188,
+    "candidate_predictions": [
+      78.1810073852539,
+      80.53458404541016,
+      78.269775390625,
+      85.3414535522461,
+      83.90550231933594
+    ]
+  },
+  {
+    "task_id": "gsm8k-272",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 95.77886199951172,
+    "observed_objective": 94.4521484375,
+    "candidate_predictions": [
+      91.8841781616211,
+      91.397705078125,
+      95.23629760742188,
+      97.37003326416016,
+      95.77886199951172
+    ]
+  },
+  {
+    "task_id": "gsm8k-1263",
+    "chosen": 0,
+    "candidate_count": 5,
+    "picked": 3,
+    "predicted_objective": 61.57752990722656,
+    "observed_objective": 109.67333984375,
+    "candidate_predictions": [
+      61.57752990722656,
+      65.79515075683594,
+      72.56871032714844,
+      61.29190444946289,
+      68.49613952636719
+    ]
+  },
+  {
+    "task_id": "gsm8k-937",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 77.6432113647461,
+    "observed_objective": 61.54765701293945,
+    "candidate_predictions": [
+      67.00751495361328,
+      68.04985046386719,
+      71.11177062988281,
+      77.6432113647461,
+      73.44445037841797
+    ]
+  },
+  {
+    "task_id": "gsm8k-651",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 77.0653076171875,
+    "observed_objective": 121.75663757324219,
+    "candidate_predictions": [
+      73.78988647460938,
+      74.93077087402344,
+      82.10812377929688,
+      77.0653076171875,
+      69.18404388427734
+    ]
+  },
+  {
+    "task_id": "gsm8k-358",
+    "chosen": 1,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 97.50386047363281,
+    "observed_objective": 131.31211853027344,
+    "candidate_predictions": [
+      101.32795715332031,
+      97.50386047363281,
+      101.47515869140625,
+      109.46619415283203,
+      102.09579467773438
+    ]
+  },
+  {
+    "task_id": "gsm8k-1159",
+    "chosen": 2,
+    "candidate_count": 5,
+    "picked": 0,
+    "predicted_objective": 71.83882904052734,
+    "observed_objective": 75.91424560546875,
+    "candidate_predictions": [
+      66.29898834228516,
+      68.81085205078125,
+      71.83882904052734,
+      79.48945617675781,
+      74.13788604736328
+    ]
+  },
+  {
+    "task_id": "gsm8k-397",
+    "chosen": 3,
+    "candidate_count": 5,
+    "picked": 1,
+    "predicted_objective": 100.47745513916016,
+    "observed_objective": 64.43912506103516,
+    "candidate_predictions": [
+      97.43621826171875,
+      94.36859130859375,
+      97.46788024902344,
+      100.47745513916016,
+      98.79271697998047
+    ]
+  },
+  {
+    "task_id": "gsm8k-631",
+    "chosen": 4,
+    "candidate_count": 5,
+    "picked": 4,
+    "predicted_objective": 57.181636810302734,
+    "observed_objective": 64.65165710449219,
+    "candidate_predictions": [
+      75.8685531616211,
+      75.1991195678711,
+      83.54251861572266,
+      76.19485473632812,
+      57.181636810302734
+    ]
+  }
+]
